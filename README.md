@@ -1,7 +1,7 @@
 # BÀI TIỂU LUẬN CUỐI KỲ - KIỂM THỬ PHẦN MỀM
 
 ## 1. Thông tin chung
-- **Tên nhóm**: HunggingFace 
+- **Tên nhóm**: HuggingFace 
 - **Repository**: Kho lưu trữ mã nguồn và quản lý tiến độ suốt học kỳ.
 
 ## 2. Danh sách thành viên
