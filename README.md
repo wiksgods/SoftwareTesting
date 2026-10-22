@@ -8,7 +8,7 @@
 
 | STT | Họ và tên | MSSV | Vai trò dự kiến |
 |:---:|:---|:---:|:---|
-| 1 | Phùng Văn Toàn | 50.01.104.164 | Nhóm trưởng / Quản lý dự án |
+| 1 | Phùng Văn Toàn | 50.01.104.164 | ABC  |
 | 2 | [Họ và tên thành viên 2] | [MSSV] | [Vai trò dự kiến] |
 | 3 | [Họ và tên thành viên 3] | [MSSV] | [Vai trò dự kiến] |
 | 4 | [Họ và tên thành viên 4] | [MSSV] | [Vai trò dự kiến] |
