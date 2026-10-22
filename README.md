@@ -10,7 +10,7 @@
 |:---:|:---|:---:|:---|
 | 1 | Phùng Văn Toàn | 50.01.104.164 | ABC  |
 | 2 | Hồ Văn Tài | 50.01.104.137 | Dính lẹo |
-| 3 | Nguyễn Cao Sang | 50.01.104.133 | [Vai trò dự kiến] |
+| 3 | Nguyễn Cao Sang | 50.01.104.133 | Siêu dính |
 | 4 | [Họ và tên thành viên 4] | [MSSV] | [Vai trò dự kiến] |
 
 ## 3. Quy trình làm việc trên GitHub
