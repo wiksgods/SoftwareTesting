@@ -1,0 +1,9 @@
+case_id,points,expected_tier,note
+BVA-TIER-01,-1,Member,"Diem am (lop ngoai bien duoi)"
+BVA-TIER-02,0,Member,"Bien duoi 0 diem"
+BVA-TIER-03,399,Member,"Can bien duoi Gold (400 - 1)"
+BVA-TIER-04,400,Gold Member,"Bien dung Gold (400 diem)"
+BVA-TIER-05,401,Gold Member,"Can bien tren Gold (400 + 1)"
+BVA-TIER-06,999,Gold Member,"Can bien duoi VIP (1000 - 1)"
+BVA-TIER-07,1000,VIP,"Bien dung VIP (1000 diem)"
+BVA-TIER-08,1001,VIP,"Can bien tren VIP (1000 + 1)"
