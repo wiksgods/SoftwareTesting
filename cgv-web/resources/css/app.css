@@ -1,0 +1,233 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Be Vietnam Pro", "Inter", system-ui, -apple-system, sans-serif;
+  --font-heading: "Be Vietnam Pro", "Inter", system-ui, -apple-system, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.2);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  --background: #f5f6f9;
+  --foreground: #141620;
+  --card: #ffffff;
+  --card-foreground: #141620;
+  --popover: #ffffff;
+  --popover-foreground: #141620;
+  --primary: #d92d43;
+  --primary-foreground: #ffffff;
+  --secondary: #f2f4f8;
+  --secondary-foreground: #141620;
+  --muted: #f2f4f8;
+  --muted-foreground: #64748b;
+  --accent: #fff1f3;
+  --accent-foreground: #d92d43;
+  --destructive: #d92d43;
+  --border: rgba(227, 230, 238, 0.35);
+  --input: #9aa5ba;
+  --ring: #d92d43;
+  --radius: 0.625rem;
+}
+
+.dark {
+  --background: #0e0f16;
+  --foreground: #f8fafc;
+  --card: #141620;
+  --card-foreground: #f8fafc;
+  --popover: #1b1d27;
+  --popover-foreground: #f8fafc;
+  --primary: #d92d43;
+  --primary-foreground: #ffffff;
+  --secondary: #1b1d27;
+  --secondary-foreground: #f8fafc;
+  --muted: #242733;
+  --muted-foreground: #94a3b8;
+  --accent: #242733;
+  --accent-foreground: #f8fafc;
+  --destructive: #ef4444;
+  --border: rgba(255, 255, 255, 0.04);
+  --input: rgba(255, 255, 255, 0.18);
+  --ring: #d92d43;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    max-width: 100%;
+    overflow-x: clip;
+  }
+}
+
+.cgv-gold-card {
+  background: linear-gradient(135deg, #e9c97a 0%, #c89d4e 52%, #a2772e 100%);
+}
+
+.cgv-promo-banner {
+  background: linear-gradient(110deg, #8a1d2f 0%, #4b1525 52%, #181520 100%);
+}
+
+html:has(.dark),
+html:has(.dark) body {
+  background-color: #0e0f16;
+  color-scheme: dark;
+}
+
+html,
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.cgv-sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.32) transparent;
+}
+
+.cgv-sidebar-scroll::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.cgv-sidebar-scroll::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.cgv-sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cgv-sidebar-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.28);
+  border-radius: 9999px;
+}
+
+.cgv-sidebar-scroll:hover::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.52);
+}
+
+.cgv-main-scroll,
+.cgv-list-scroll,
+[data-cgv-select-menu],
+[class*="overflow-y-auto"]:not(.cgv-sidebar-scroll),
+[class*="overflow-x-auto"]:not(.cgv-sidebar-scroll),
+[class*="overflow-auto"]:not(.cgv-sidebar-scroll) {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(100, 116, 139, 0.32) transparent;
+}
+
+.cgv-main-scroll::-webkit-scrollbar,
+.cgv-list-scroll::-webkit-scrollbar,
+[data-cgv-select-menu]::-webkit-scrollbar,
+[class*="overflow-y-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar,
+[class*="overflow-x-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar,
+[class*="overflow-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.cgv-main-scroll::-webkit-scrollbar-button,
+.cgv-list-scroll::-webkit-scrollbar-button,
+[data-cgv-select-menu]::-webkit-scrollbar-button,
+[class*="overflow-y-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar-button,
+[class*="overflow-x-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar-button,
+[class*="overflow-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.cgv-main-scroll::-webkit-scrollbar-track,
+.cgv-list-scroll::-webkit-scrollbar-track,
+[data-cgv-select-menu]::-webkit-scrollbar-track,
+[class*="overflow-y-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar-track,
+[class*="overflow-x-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar-track,
+[class*="overflow-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cgv-main-scroll::-webkit-scrollbar-thumb,
+.cgv-list-scroll::-webkit-scrollbar-thumb,
+[data-cgv-select-menu]::-webkit-scrollbar-thumb,
+[class*="overflow-y-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar-thumb,
+[class*="overflow-x-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar-thumb,
+[class*="overflow-auto"]:not(.cgv-sidebar-scroll)::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 116, 139, 0.28);
+  border-radius: 9999px;
+}
+
+.cgv-main-scroll:hover::-webkit-scrollbar-thumb,
+.cgv-list-scroll:hover::-webkit-scrollbar-thumb,
+[data-cgv-select-menu]:hover::-webkit-scrollbar-thumb,
+[class*="overflow-y-auto"]:not(.cgv-sidebar-scroll):hover::-webkit-scrollbar-thumb,
+[class*="overflow-x-auto"]:not(.cgv-sidebar-scroll):hover::-webkit-scrollbar-thumb,
+[class*="overflow-auto"]:not(.cgv-sidebar-scroll):hover::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 116, 139, 0.48);
+}
+
+.dark [class*="overflow-y-auto"],
+.dark [class*="overflow-x-auto"],
+.dark [class*="overflow-auto"],
+.dark .cgv-list-scroll,
+[data-cgv-select-menu].text-slate-100 {
+  scrollbar-color: rgba(148, 163, 184, 0.32) transparent;
+}
+
+.dark [class*="overflow-y-auto"]::-webkit-scrollbar-thumb,
+.dark [class*="overflow-x-auto"]::-webkit-scrollbar-thumb,
+.dark [class*="overflow-auto"]::-webkit-scrollbar-thumb,
+.dark .cgv-list-scroll::-webkit-scrollbar-thumb,
+[data-cgv-select-menu].text-slate-100::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.28);
+}
+
+.dark [class*="overflow-y-auto"]:hover::-webkit-scrollbar-thumb,
+.dark [class*="overflow-x-auto"]:hover::-webkit-scrollbar-thumb,
+.dark [class*="overflow-auto"]:hover::-webkit-scrollbar-thumb,
+.dark .cgv-list-scroll:hover::-webkit-scrollbar-thumb,
+[data-cgv-select-menu].text-slate-100:hover::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.52);
+}
