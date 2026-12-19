@@ -21,3 +21,7 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+/coverage-html
+/coverage.xml
+/coverage-summary.txt
+/unit-junit.xml
