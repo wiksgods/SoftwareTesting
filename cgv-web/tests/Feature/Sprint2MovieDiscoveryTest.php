@@ -64,8 +64,8 @@ class Sprint2MovieDiscoveryTest extends TestCase
 
     public function test_ph03_movie_detail_metadata_trailer_playback_and_hide_when_missing(): void
     {
-        // Cố định khung giờ ban ngày để tránh suất tối hôm nay đã qua giờ khi chạy test vào buổi tối
-        Carbon::setTestNow(Carbon::today('Asia/Ho_Chi_Minh')->setTime(10, 0));
+        // Cố định đầu ngày (00:01 VN) để suất mở bán hôm nay (seeded >= 02:00) luôn nằm ở tương lai ở mọi khung giờ chạy CI
+        Carbon::setTestNow(Carbon::today('Asia/Ho_Chi_Minh')->setTime(0, 1));
         try {
             // Phim có video hero MP4 -> hiện mô tả, thời lượng, nhãn tuổi, ngôn ngữ, định dạng, nút Chọn suất & nền video MP4 (không nhúng YouTube / không nút Xem trailer)
             $withTrailer = $this->get('/movie/PH01')->assertStatus(200);
