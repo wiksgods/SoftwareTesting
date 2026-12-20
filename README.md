@@ -27,7 +27,7 @@ SoftwareTesting/
 │   ├── app/Services/                          # 3 hàm hộp trắng: validateSchedule, calculateSummary, verifyEmailChangeOtp
 │   └── tests/
 │       ├── Unit/                              # 56 ca Unit Test PHPUnit (Hộp trắng, EP/BVA, Decision Table, Refund)
-│       └── Feature/                           # 73 ca Feature/Integration Test PHPUnit
+│       └── Feature/                           # 72 ca Feature/Integration Test PHPUnit
 ├── tests/
 │   ├── data/                                  # Tập dữ liệu kiểm thử CSV tách khỏi mã nguồn (EP/BVA, Decision Table)
 │   ├── ui/                                    # 10 kịch bản kiểm thử UI E2E Playwright (Page Object Model)
@@ -66,7 +66,7 @@ cd SoftwareTesting/cgv-web
 # Chạy riêng bộ Unit Test (56 ca: Hộp trắng + EP/BVA CSV + Bảng quyết định + Hoàn vé)
 php artisan test --testsuite=Unit
 
-# Chạy toàn bộ 129 ca PHPUnit (Unit + Feature Regression)
+# Chạy toàn bộ 128 ca PHPUnit (56 Unit + 72 Feature Regression)
 php artisan test
 
 # Chạy kèm báo cáo độ bao phủ (cần PCOV hoặc Xdebug)
