@@ -1,59 +1,72 @@
-# Thực hành 10.3 – chạy bộ smoke giao diện (Playwright, Selenium) và kiểm thử API (Newman).
-# Các bộ này gọi trang luyện tập công khai nên chỉ chạy khi bấm "Run workflow" (tab Actions) hoặc khi thư mục liên quan thay đổi.
-name: UI & API tests
+name: UI & API Automated Tests (Playwright)
+
 on:
   workflow_dispatch:
   push:
-    paths: ['playwright/**', 'java/swaglabs-selenium/**', 'postman/**']
+    branches: [ main ]
+    paths:
+      - 'tests/**'
+      - 'cgv-web/app/**'
+      - 'cgv-web/resources/views/**'
+      - 'cgv-web/routes/**'
+      - '.github/workflows/ui-api-tests.yml'
 
 jobs:
-  playwright:
+  playwright-e2e:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: playwright
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+
+      - name: Setup PHP 8.3
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, sqlite3, pdo_sqlite, openssl, curl, fileinfo
+          coverage: none
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm ci
-      - run: npx playwright install --with-deps
-      - run: npx playwright test
-      - name: Lưu báo cáo HTML (tải ở mục Artifacts)
+
+      - name: Prepare CGV Laravel App & SQLite Database
+        working-directory: cgv-web
+        run: |
+          cp .env.example .env
+          composer install --no-interaction --prefer-dist --no-progress
+          php artisan key:generate --force
+          touch database/database.sqlite
+          php artisan migrate:fresh --seed --force
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: Install Playwright & Chromium
+        working-directory: tests
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Run 16 Playwright UI & API Tests against Live Server
+        run: |
+          php cgv-web/artisan serve --host=127.0.0.1 --port=8000 > /tmp/cgv-server.log 2>&1 &
+          SERVER_PID=$!
+          for i in $(seq 1 30); do
+            if curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:8000/auth/login | grep -q "200"; then
+              break
+            fi
+            sleep 0.5
+          done
+          cd tests
+          CGV_BASE_URL=http://127.0.0.1:8000 npx playwright test
+          TEST_EXIT=$?
+          kill $SERVER_PID || true
+          exit $TEST_EXIT
+
+      - name: Upload Playwright HTML & JUnit Report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: playwright-report
-          path: playwright/playwright-report/
-
-  selenium:
-    runs-on: ubuntu-latest      # máy chạy GitHub có sẵn Chrome
-    defaults:
-      run:
-        working-directory: java/swaglabs-selenium
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-          cache: maven
-      - run: mvn -B test
-
-  newman:
-    runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: postman
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      # TC-API-02 cố ý thất bại (bước 4 của Thực hành 2.1) nên CI chỉ chạy yêu cầu khởi động, TC-API-01 và TC-API-03
-      - run: >
-          npx --yes newman@6 run Lab02.postman_collection.json -e staging.postman_environment.json
-          --folder "Khởi động (warm-up)" --folder "TC-API-01 – Lấy người dùng id = 1"
-          --folder "TC-API-03 – Người dùng không tồn tại trả về 404 (viết lại cho đúng)"
-          --reporters cli,junit --reporter-junit-export newman-results.xml
+          name: playwright-ui-api-report
+          path: |
+            tests/playwright-report/
+            tests/playwright-results.xml

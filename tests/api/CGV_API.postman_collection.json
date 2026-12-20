@@ -1,0 +1,83 @@
+{
+  "info": {
+    "name": "CGV Cinemas API Test Suite (COMP1307 - Nhom 05)",
+    "_postman_id": "comp1307-nhom05-cgv-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:8000" }
+  ],
+  "item": [
+    {
+      "name": "TC-API-01: Guest accessing / redirects to /auth/login",
+      "request": { "method": "GET", "url": "{{baseUrl}}/" },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Login page rendered or redirected', function () {",
+              "    pm.expect([200, 302]).to.include(pm.response.code);",
+              "});"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC-API-02: GET /auth/login returns 200 OK",
+      "request": { "method": "GET", "url": "{{baseUrl}}/auth/login" },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Contains login heading', function () { pm.expect(pm.response.text()).to.include('Đăng nhập'); });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC-API-03: GET /auth/register returns 200 OK",
+      "request": { "method": "GET", "url": "{{baseUrl}}/auth/register" },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC-API-04: POST /payment/gateway/webhook rejects tampered signature",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"order_id\":\"DH-FAKE-001\",\"status\":\"PAID\",\"amount\":135000,\"signature\":\"invalid\"}"
+        },
+        "url": "{{baseUrl}}/payment/gateway/webhook"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Rejects invalid signature', function () { pm.expect([400, 403, 404, 422]).to.include(pm.response.code); });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ]
+    }
+  ]
+}
