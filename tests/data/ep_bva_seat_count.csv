@@ -1,0 +1,7 @@
+case_id,seat_count,seats_csv,expected_valid,note
+BVA-SEAT-01,0,"",false,"min - 1 (0 ghe - khong hop le)"
+BVA-SEAT-02,1,"A1",true,"min (1 ghe - bien duoi hop le)"
+BVA-SEAT-03,2,"A1|A2",true,"min + 1 (2 ghe - hop le)"
+BVA-SEAT-04,7,"A1|A2|A3|A4|A5|A6|A7",true,"max - 1 (7 ghe - hop le)"
+BVA-SEAT-05,8,"A1|A2|A3|A4|A5|A6|A7|A8",true,"max (8 ghe - bien tren hop le)"
+BVA-SEAT-06,9,"A1|A2|A3|A4|A5|A6|A7|A8|A9",false,"max + 1 (9 ghe - vuot gioi han)"

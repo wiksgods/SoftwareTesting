@@ -1,0 +1,11 @@
+case_id,seats_csv,voucher_code,redeem_points,customer_tier,customer_points,expected_discount,expect_voucher_error,note
+DT-01,"A1|A2","",false,Member,100,0,false,"Khong voucher, khong doi diem"
+DT-02,"D1|D2","CGV-GOLD-50K",false,Gold,1450,50000,false,"Voucher fixed 50K hop le cho Gold, don >= 200K"
+DT-03,"D1|D2","CGV-VIP-80K",false,VIP,3820,80000,false,"Voucher fixed 80K hop le cho VIP, don >= 200K"
+DT-04,"D1|D2","CGV-VIP-80K",false,Gold,1450,0,true,"Gold dung voucher VIP -> tu choi"
+DT-05,"A1","CGV-GOLD-50K",false,Gold,1450,0,true,"Don < 200K -> khong du don toi thieu"
+DT-06,"D1|D2","OLD-EXP-20",false,Gold,1450,0,true,"Voucher da het han"
+DT-07,"D1|D2","NOT-EXIST-99",false,Gold,1450,0,true,"Voucher khong ton tai"
+DT-08,"D1|D2","",true,Gold,1450,50000,false,"Doi 500 diem giam 50K (du diem)"
+DT-09,"D1|D2","",true,Member,240,0,false,"Doi diem nhung khong du 500 diem"
+DT-10,"D1|D2","CGV-GOLD-50K",true,Gold,1450,100000,false,"Ket hop voucher 50K + doi 500 diem = 100K"
