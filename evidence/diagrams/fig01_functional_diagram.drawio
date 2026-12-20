@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Diagram" id="d1">
+    <mxGraphModel dx="1680" dy="500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1680" pageHeight="500" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="root" value="HỆ THỐNG QUẢN LÝ &amp;amp; ĐẶT VÉ XEM PHIM CGV CINEMAS&lt;br/&gt;&lt;span style=&quot;font-size:19px;font-weight:400;&quot;&gt;cgv-web v1.0.0 — PHP Laravel 12 · Kiến trúc 3 lớp (PL / BLL / DAL / DTO)&lt;/span&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#124372;strokeColor=#124372;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=25;fontStyle=1;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="10" width="1560" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="m1_h" value="CN1 – Tài khoản" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1E5B94;strokeColor=#124372;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=21;fontStyle=1;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=6;spacingBottom=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="7" y="156" width="266" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="m1_b" value="&lt;div style=&quot;line-height:1.48;&quot;&gt;• Đăng ký &amp;amp; OTP 6 số&lt;br/&gt;• Đăng nhập đa định danh&lt;br/&gt;• Đổi email &amp;amp; Quên MK&lt;br/&gt;• Phân quyền RBAC (403)&lt;/div&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=20;fontStyle=0;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=11;spacingTop=8;spacingBottom=8;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="7" y="260" width="266" height="224" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_r_0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#124372;strokeWidth=2.6;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#124372;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="root" target="m1_h">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="840" y="130"/><mxPoint x="140" y="130"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_h_0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5B94;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#1E5B94;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="m1_h" target="m1_b">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="m2_h" value="CN2 – Tìm kiếm &amp;amp; Lịch" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1E5B94;strokeColor=#124372;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=21;fontStyle=1;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=6;spacingBottom=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="287" y="156" width="266" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="m2_b" value="&lt;div style=&quot;line-height:1.48;&quot;&gt;• Khám phá phim &amp;amp; Trailer&lt;br/&gt;• Lọc rạp / định dạng&lt;br/&gt;• Chọn ngày 7 ngày (VN)&lt;br/&gt;• Nhãn tuổi P/K/T13–T18&lt;/div&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=20;fontStyle=0;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=11;spacingTop=8;spacingBottom=8;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="287" y="260" width="266" height="224" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_r_1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#124372;strokeWidth=2.6;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#124372;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="root" target="m2_h">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="840" y="130"/><mxPoint x="420" y="130"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_h_1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5B94;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#1E5B94;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="m2_h" target="m2_b">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="m3_h" value="CN3 – Đặt vé &amp;amp; Combo" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1E5B94;strokeColor=#124372;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=21;fontStyle=1;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=6;spacingBottom=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="567" y="156" width="266" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="m3_b" value="&lt;div style=&quot;line-height:1.48;&quot;&gt;• Sơ đồ ghế từng phòng&lt;br/&gt;• Giữ ghế 10p (1–8 ghế)&lt;br/&gt;• Chọn combo bắp nước&lt;br/&gt;• Voucher &amp;amp; Đổi 500 điểm&lt;/div&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=20;fontStyle=0;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=11;spacingTop=8;spacingBottom=8;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="567" y="260" width="266" height="224" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_r_2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#124372;strokeWidth=2.6;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#124372;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="root" target="m3_h">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="840" y="130"/><mxPoint x="700" y="130"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_h_2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5B94;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#1E5B94;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="m3_h" target="m3_b">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="m4_h" value="CN4 – Quản trị Admin" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1E5B94;strokeColor=#124372;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=21;fontStyle=1;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=6;spacingBottom=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="847" y="156" width="266" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="m4_b" value="&lt;div style=&quot;line-height:1.48;&quot;&gt;• Quản lý Phim &amp;amp; Phòng&lt;br/&gt;• Xếp lịch RB1 (+15p dọn)&lt;br/&gt;• Bảng giá động &amp;amp; Voucher&lt;br/&gt;• Xét hạng thẻ &amp;amp; CSV&lt;/div&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=20;fontStyle=0;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=11;spacingTop=8;spacingBottom=8;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="847" y="260" width="266" height="224" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_r_3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#124372;strokeWidth=2.6;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#124372;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="root" target="m4_h">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="840" y="130"/><mxPoint x="980" y="130"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_h_3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5B94;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#1E5B94;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="m4_h" target="m4_b">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="m5_h" value="CN5 – Thanh toán &amp;amp; Vé" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1E5B94;strokeColor=#124372;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=21;fontStyle=1;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=6;spacingBottom=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1127" y="156" width="266" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="m5_b" value="&lt;div style=&quot;line-height:1.48;&quot;&gt;• payOS VietQR / Sandbox&lt;br/&gt;• Webhook HMAC-SHA256&lt;br/&gt;• Xuất vé QR từng ghế&lt;br/&gt;• Soát vé QR 1 lần&lt;/div&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=20;fontStyle=0;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=11;spacingTop=8;spacingBottom=8;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1127" y="260" width="266" height="224" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_r_4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#124372;strokeWidth=2.6;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#124372;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="root" target="m5_h">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="840" y="130"/><mxPoint x="1260" y="130"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_h_4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5B94;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#1E5B94;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="m5_h" target="m5_b">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="m6_h" value="CN6 – Hủy vé &amp;amp; Hoàn" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1E5B94;strokeColor=#124372;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=21;fontStyle=1;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=6;spacingBottom=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1407" y="156" width="266" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="m6_b" value="&lt;div style=&quot;line-height:1.52;&quot;&gt;• ĐK ≥ 2h trước chiếu&lt;br/&gt;• Hoàn từng vé / toàn đơn&lt;br/&gt;• Xử lý thanh toán trễ&lt;br/&gt;• Quản lý duyệt &amp;gt; 500K&lt;/div&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;strokeWidth=2.2;fontFamily=Segoe UI;fontSize=20;fontStyle=0;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=11;spacingRight=11;spacingTop=8;spacingBottom=8;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1407" y="260" width="266" height="224" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_r_5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#124372;strokeWidth=2.6;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#124372;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="root" target="m6_h">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="840" y="130"/><mxPoint x="1540" y="130"/></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_h_5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E5B94;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#1E5B94;labelBackgroundColor=#FFFFFF;shadow=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="m6_h" target="m6_b">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
