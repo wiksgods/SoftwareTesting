@@ -58,12 +58,9 @@ class BookingService
                 'type' => $ve->ghe->loai_ghe,
                 'status' => $ve->trang_thai,
                 'roomMaintenance' => $ve->ghe->trang_thai === 'Bảo trì',
-                'price' => $this->pricingRepo->resolveSeatPrice(
+                'price' => $this->pricingRepo->resolveSeatPriceForShowtime(
                     $ve->ghe->loai_ghe,
-                    $showtime->dinh_dang_chieu,
-                    'Cuối tuần',
-                    'Sau 17:00',
-                    (int) $showtime->gia_co_ban
+                    $showtime
                 ),
             ];
         }
