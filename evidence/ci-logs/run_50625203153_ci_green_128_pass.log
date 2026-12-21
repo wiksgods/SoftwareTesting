@@ -1,0 +1,675 @@
+phpunit-tests	Set up job	﻿2026-12-20T12:29:07.0270594Z Current runner version: '2.338.2'
+phpunit-tests	Set up job	2026-12-20T12:29:07.0296493Z ##[group]Runner Image Provisioner
+phpunit-tests	Set up job	2026-12-20T12:29:07.0297384Z Hosted Compute Agent
+phpunit-tests	Set up job	2026-12-20T12:29:07.0297968Z Version: 20261207.648
+phpunit-tests	Set up job	2026-12-20T12:29:07.0298679Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+phpunit-tests	Set up job	2026-12-20T12:29:07.0299444Z Build Date: 2026-12-07T12:11:09Z
+phpunit-tests	Set up job	2026-12-20T12:29:07.0300158Z Worker ID: {968703fb-8b85-4ea9-aa70-9e0f5496ba1a}
+phpunit-tests	Set up job	2026-12-20T12:29:07.0300875Z Region: westus
+phpunit-tests	Set up job	2026-12-20T12:29:07.0301416Z Cloud: Azure
+phpunit-tests	Set up job	2026-12-20T12:29:07.0302025Z ##[endgroup]
+phpunit-tests	Set up job	2026-12-20T12:29:07.0303512Z ##[group]Operating System
+phpunit-tests	Set up job	2026-12-20T12:29:07.0304218Z Ubuntu
+phpunit-tests	Set up job	2026-12-20T12:29:07.0304762Z 26.04.1
+phpunit-tests	Set up job	2026-12-20T12:29:07.0305273Z LTS
+phpunit-tests	Set up job	2026-12-20T12:29:07.0305996Z ##[endgroup]
+phpunit-tests	Set up job	2026-12-20T12:29:07.0306605Z ##[group]Runner Image
+phpunit-tests	Set up job	2026-12-20T12:29:07.0307177Z Image: ubuntu-26.04
+phpunit-tests	Set up job	2026-12-20T12:29:07.0307810Z Version: 20261214.36.1
+phpunit-tests	Set up job	2026-12-20T12:29:07.0308852Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+phpunit-tests	Set up job	2026-12-20T12:29:07.0310653Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+phpunit-tests	Set up job	2026-12-20T12:29:07.0312007Z ##[endgroup]
+phpunit-tests	Set up job	2026-12-20T12:29:07.0313324Z ##[group]GITHUB_TOKEN Permissions
+phpunit-tests	Set up job	2026-12-20T12:29:07.0315166Z Contents: read
+phpunit-tests	Set up job	2026-12-20T12:29:07.0316345Z Metadata: read
+phpunit-tests	Set up job	2026-12-20T12:29:07.0316981Z Packages: read
+phpunit-tests	Set up job	2026-12-20T12:29:07.0317601Z ##[endgroup]
+phpunit-tests	Set up job	2026-12-20T12:29:07.0319743Z Secret source: Actions
+phpunit-tests	Set up job	2026-12-20T12:29:07.0320746Z Cache mode: write
+phpunit-tests	Set up job	2026-12-20T12:29:07.0321520Z Prepare workflow directory
+phpunit-tests	Set up job	2026-12-20T12:29:07.0790262Z Prepare all required actions
+phpunit-tests	Set up job	2026-12-20T12:29:07.0859463Z Getting action download info
+phpunit-tests	Set up job	2026-12-20T12:29:07.5378902Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+phpunit-tests	Set up job	2026-12-20T12:29:07.6688243Z Download action repository 'shivammathur/setup-php@v2' (SHA:c91f2a269170e088f7ac26baf75b2ed61772ce8a)
+phpunit-tests	Set up job	2026-12-20T12:29:07.9349355Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+phpunit-tests	Set up job	2026-12-20T12:29:07.9998475Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+phpunit-tests	Set up job	2026-12-20T12:29:08.1868829Z Complete job name: phpunit-tests
+phpunit-tests	Run actions/checkout@v4	﻿2026-12-20T12:29:08.2853534Z ##[group]Run actions/checkout@v4
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2854814Z with:
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2855311Z   repository: wiksgods/SoftwareTesting
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2859105Z   token: ***
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2859554Z   ssh-strict: true
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2860012Z   ssh-user: git
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2860468Z   persist-credentials: true
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2860970Z   clean: true
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2861421Z   sparse-checkout-cone-mode: true
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2861957Z   fetch-depth: 1
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2862669Z   fetch-tags: false
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2863117Z   show-progress: true
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2863720Z   lfs: false
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2864292Z   submodules: false
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2864749Z   set-safe-directory: true
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2865298Z   allow-unsafe-pr-checkout: false
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.2866295Z ##[endgroup]
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.3923018Z Syncing repository: wiksgods/SoftwareTesting
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.3926339Z ##[group]Getting Git version info
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.3927714Z Working directory is '/home/runner/work/SoftwareTesting/SoftwareTesting'
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.3929721Z [command]/usr/bin/git version
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.3949426Z git version 2.56.1
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.3976186Z ##[endgroup]
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.3993531Z Temporarily overriding HOME='/home/runner/work/_temp/494aa508-5723-4373-af22-4a62d708f1f4' before making global git config changes
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.3996651Z Adding repository directory to the temporary git global config as a safe directory
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.3999107Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/SoftwareTesting/SoftwareTesting
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4067651Z Deleting the contents of '/home/runner/work/SoftwareTesting/SoftwareTesting'
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4071061Z ##[group]Initializing the repository
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4075355Z [command]/usr/bin/git init /home/runner/work/SoftwareTesting/SoftwareTesting
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4205553Z hint: Using 'master' as the name for the initial branch. This default branch name
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4208801Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4210434Z hint: to use in all of your new repositories, which will suppress this warning,
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4211636Z hint: call:
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4212349Z hint:
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4213171Z hint: 	git config --global init.defaultBranch <name>
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4214148Z hint:
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4215084Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4216778Z hint: 'development'. The just-created branch can be renamed via this command:
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4218168Z hint:
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4218919Z hint: 	git branch -m <name>
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4219758Z hint:
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4220830Z hint: Disable this message with "git config set advice.defaultBranchName false"
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4222787Z Initialized empty Git repository in /home/runner/work/SoftwareTesting/SoftwareTesting/.git/
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4232247Z [command]/usr/bin/git remote add origin https://github.com/wiksgods/SoftwareTesting
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4304592Z ##[endgroup]
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4306563Z ##[group]Disabling automatic garbage collection
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4320331Z [command]/usr/bin/git config --local gc.auto 0
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4379512Z ##[endgroup]
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4380423Z ##[group]Setting up auth
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4381181Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4409641Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.4975187Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.5011419Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.5291399Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.5329051Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.5607063Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.5648633Z ##[endgroup]
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.5650182Z ##[group]Fetching the repository
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:08.5660873Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c2943ac63fb6efd94d57f37ed1a40fbbdbaf0e23:refs/remotes/origin/main
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.5140059Z From https://github.com/wiksgods/SoftwareTesting
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.5141382Z  * [new ref]         c2943ac63fb6efd94d57f37ed1a40fbbdbaf0e23 -> origin/main
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.5147555Z ##[endgroup]
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.5148731Z ##[group]Determining the checkout info
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.5151593Z ##[endgroup]
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.5160487Z [command]/usr/bin/git sparse-checkout disable
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.5647192Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.5681150Z ##[group]Checking out the ref
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.5688078Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.6737494Z Switched to a new branch 'main'
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.6742329Z branch 'main' set up to track 'origin/main'.
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.6758388Z ##[endgroup]
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.6811323Z [command]/usr/bin/git log -1 --format=%H
+phpunit-tests	Run actions/checkout@v4	2026-12-20T12:29:10.6838089Z c2943ac63fb6efd94d57f37ed1a40fbbdbaf0e23
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	﻿2026-12-20T12:29:10.7177804Z ##[group]Run shivammathur/setup-php@v2
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:10.7178464Z with:
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:10.7178722Z   php-version: 8.3
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:10.7179095Z   extensions: mbstring, sqlite3, pdo_sqlite, openssl, curl, fileinfo
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:10.7179508Z   coverage: pcov
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:10.7179769Z   ini-file: production
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:10.7182318Z   github-token: ***
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:10.7182599Z ##[endgroup]
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:10.7586628Z [command]/usr/bin/bash /home/runner/work/_actions/shivammathur/setup-php/v2/src/scripts/run.sh
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:10.7787400Z 
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:10.7788556Z ^[[90;1m==> ^[[0m^[[37;1mSetup PHP^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2090719Z ^[[32;1m✓ ^[[0m^[[34;1mPHP ^[[0m^[[90;1mInstalled PHP 8.3.38^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2091729Z 
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2097273Z ^[[90;1m==> ^[[0m^[[37;1mSetup Extensions^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2620144Z ^[[32;1m✓ ^[[0m^[[34;1mmbstring ^[[0m^[[90;1mEnabled^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2658111Z ^[[32;1m✓ ^[[0m^[[34;1msqlite3 ^[[0m^[[90;1mEnabled^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2680785Z ^[[32;1m✓ ^[[0m^[[34;1mpdo_sqlite ^[[0m^[[90;1mEnabled^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2717968Z ^[[32;1m✓ ^[[0m^[[34;1mopenssl ^[[0m^[[90;1mEnabled^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2753350Z ^[[32;1m✓ ^[[0m^[[34;1mcurl ^[[0m^[[90;1mEnabled^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2784546Z ^[[32;1m✓ ^[[0m^[[34;1mfileinfo ^[[0m^[[90;1mEnabled^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2786476Z 
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.2786845Z ^[[90;1m==> ^[[0m^[[37;1mSetup Tools^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.5752007Z ^[[32;1m✓ ^[[0m^[[34;1mcomposer ^[[0m^[[90;1mAdded composer 2.11.4^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.5752955Z 
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:12.5753445Z ^[[90;1m==> ^[[0m^[[37;1mSetup Coverage^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:13.0391551Z ^[[32;1m✓ ^[[0m^[[34;1mpcov.enabled=1 ^[[0m^[[90;1mAdded to php.ini^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:13.1359540Z ^[[32;1m✓ ^[[0m^[[34;1mpcov ^[[0m^[[90;1mPCOV 1.0.12 enabled as coverage driver^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:13.1360508Z 
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:13.1360851Z ^[[90;1m==> ^[[0m^[[37;1mSponsor setup-php^[[0m
+phpunit-tests	Setup PHP 8.3 with PCOV coverage	2026-12-20T12:29:13.1361708Z ^[[32;1m✓ ^[[0m^[[34;1msetup-php ^[[0m^[[90;1mhttps://setup-php.com/sponsor^[[0m
+phpunit-tests	Setup Node.js 22	﻿2026-12-20T12:29:13.1549076Z ##[group]Run actions/setup-node@v4
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.1549414Z with:
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.1549614Z   node-version: 22
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.1549827Z   always-auth: false
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.1550043Z   check-latest: false
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.1552472Z   token: ***
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.1552669Z env:
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.1552862Z   COMPOSER_PROCESS_TIMEOUT: 0
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.1553120Z   COMPOSER_NO_INTERACTION: 1
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.1553360Z   COMPOSER_NO_AUDIT: 1
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.1553572Z ##[endgroup]
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.3056422Z (node:2861) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.3057872Z (Use `node --trace-deprecation ...` to show where the warning was created)
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.3058541Z Found in cache @ /opt/hostedtoolcache/node/22.24.0/x64
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.3067074Z ##[group]Environment details
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.7408987Z node: v22.24.0
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.7409691Z npm: 10.9.9
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.7410841Z yarn: 1.22.22
+phpunit-tests	Setup Node.js 22	2026-12-20T12:29:13.7411746Z ##[endgroup]
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	﻿2026-12-20T12:29:13.7558987Z ##[group]Run cp .env.example .env
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7559426Z ^[[36;1mcp .env.example .env^[[0m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7559896Z ^[[36;1mcomposer install --no-interaction --prefer-dist --no-progress^[[0m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7560350Z ^[[36;1mphp artisan key:generate --force^[[0m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7560686Z ^[[36;1mnpm ci --no-audit --no-fund^[[0m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7560962Z ^[[36;1mnpm run build^[[0m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7608847Z shell: /usr/bin/bash -e {0}
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7609186Z env:
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7609442Z   COMPOSER_PROCESS_TIMEOUT: 0
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7609759Z   COMPOSER_NO_INTERACTION: 1
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7610055Z   COMPOSER_NO_AUDIT: 1
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.7610321Z ##[endgroup]
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.9408443Z Installing dependencies from lock file (including require-dev)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:13.9500597Z Verifying lock file contents can be installed on current platform.
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0615678Z Package operations: 115 installs, 0 updates, 0 removals
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0624837Z   - Downloading dasprid/enum (1.0.7)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0630652Z   - Downloading bacon/bacon-qr-code (v3.0.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0634288Z   - Downloading composer/ca-bundle (1.6.2)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0638750Z   - Downloading doctrine/inflector (2.1.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0642079Z   - Downloading doctrine/lexer (3.0.3)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0646165Z   - Downloading dragonmantank/cron-expression (v3.6.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0650258Z   - Downloading symfony/deprecation-contracts (v3.8.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0653813Z   - Downloading psr/container (2.0.2)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0657966Z   - Downloading fakerphp/faker (v1.24.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0661334Z   - Downloading symfony/polyfill-php83 (v1.44.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0664743Z   - Downloading symfony/polyfill-mbstring (v1.44.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0668506Z   - Downloading symfony/http-foundation (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0672265Z   - Downloading fruitcake/php-cors (v1.4.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0674458Z   - Downloading symfony/polyfill-php80 (v1.43.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0676721Z   - Downloading psr/http-message (2.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0678785Z   - Downloading psr/http-client (1.0.3)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0681275Z   - Downloading ralouphie/getallheaders (3.0.3)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0683374Z   - Downloading psr/http-factory (1.1.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0686008Z   - Downloading guzzlehttp/psr7 (2.13.7)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0688414Z   - Downloading guzzlehttp/promises (2.6.2)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0690492Z   - Downloading guzzlehttp/guzzle (7.18.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0692605Z   - Downloading guzzlehttp/uri-template (v1.0.11)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0694724Z   - Downloading symfony/polyfill-intl-normalizer (v1.43.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0697105Z   - Downloading symfony/polyfill-intl-grapheme (v1.44.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0699126Z   - Downloading symfony/polyfill-ctype (v1.37.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0701177Z   - Downloading symfony/string (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0703271Z   - Downloading symfony/service-contracts (v3.8.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0705307Z   - Downloading symfony/console (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0708197Z   - Downloading nunomaduro/termwind (v2.4.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0710572Z   - Downloading voku/portable-ascii (2.1.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0713006Z   - Downloading phpoption/phpoption (1.10.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0715513Z   - Downloading graham-campbell/result-type (v1.2.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0718238Z   - Downloading vlucas/phpdotenv (v5.8.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0720302Z   - Downloading symfony/css-selector (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0722904Z   - Downloading tijsverkoyen/css-to-inline-styles (v2.4.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0725001Z   - Downloading symfony/var-dumper (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0727399Z   - Downloading symfony/polyfill-uuid (v1.43.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0729415Z   - Downloading symfony/uid (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0731451Z   - Downloading symfony/routing (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0733645Z   - Downloading symfony/process (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0735762Z   - Downloading symfony/polyfill-php85 (v1.44.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0738301Z   - Downloading symfony/polyfill-php84 (v1.43.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0740197Z   - Downloading symfony/polyfill-intl-idn (v1.43.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0742302Z   - Downloading symfony/mime (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0744363Z   - Downloading psr/event-dispatcher (1.0.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0747150Z   - Downloading symfony/event-dispatcher-contracts (v3.8.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0749220Z   - Downloading symfony/event-dispatcher (v7.4.17)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0751220Z   - Downloading psr/log (3.0.2)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0753858Z   - Downloading egulias/email-validator (4.0.5)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0756022Z   - Downloading symfony/mailer (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0758393Z   - Downloading symfony/error-handler (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0760416Z   - Downloading symfony/http-kernel (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0762552Z   - Downloading symfony/finder (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0764990Z   - Downloading ramsey/collection (2.1.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0767913Z   - Downloading brick/math (0.14.8)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0769993Z   - Downloading ramsey/uuid (4.10.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0772128Z   - Downloading psr/simple-cache (3.0.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0774308Z   - Downloading symfony/translation-contracts (v3.8.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0776663Z   - Downloading symfony/translation (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0778732Z   - Downloading symfony/polyfill-time (v1.42.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0780770Z   - Downloading psr/clock (1.0.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0782833Z   - Downloading symfony/clock (v7.4.21)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0785502Z   - Downloading carbonphp/carbon-doctrine-types (3.2.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0788263Z   - Downloading nesbot/carbon (3.15.2)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0790847Z   - Downloading monolog/monolog (3.13.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0793233Z   - Downloading league/uri-interfaces (7.10.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0795194Z   - Downloading league/uri (7.10.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0797669Z   - Downloading league/mime-type-detection (1.17.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0799711Z   - Downloading league/flysystem-local (3.35.3)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0801673Z   - Downloading league/flysystem (3.36.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0804008Z   - Downloading nette/utils (v4.1.6)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0806163Z   - Downloading nette/schema (v1.4.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0808876Z   - Downloading dflydev/dot-access-data (v3.0.3)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0810803Z   - Downloading league/config (v1.2.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0812770Z   - Downloading league/commonmark (2.10.12)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0815270Z   - Downloading laravel/serializable-closure (v2.2.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0817507Z   - Downloading laravel/prompts (v0.3.29)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0819478Z   - Downloading laravel/framework (v12.77.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0821418Z   - Downloading laravel/pail (v1.3.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0823459Z   - Downloading laravel/pint (v1.30.4)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0825538Z   - Downloading symfony/yaml (v7.4.26)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0827905Z   - Downloading laravel/sail (v1.72.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0830320Z   - Downloading nikic/php-parser (v5.10.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0832680Z   - Downloading psy/psysh (v0.12.24)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0834636Z   - Downloading laravel/tinker (v2.11.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0837381Z   - Downloading hamcrest/hamcrest-php (v3.0.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0839648Z   - Downloading mockery/mockery (1.6.15)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0842209Z   - Downloading filp/whoops (2.19.4)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0844249Z   - Downloading nunomaduro/collision (v8.9.6)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0847280Z   - Downloading staabm/side-effects-detector (1.0.5)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0849851Z   - Downloading sebastian/version (5.0.2)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0851979Z   - Downloading sebastian/type (5.1.3)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0853977Z   - Downloading sebastian/recursion-context (6.0.3)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0856257Z   - Downloading sebastian/object-reflector (4.0.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0858410Z   - Downloading sebastian/object-enumerator (6.0.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0860531Z   - Downloading sebastian/global-state (7.0.2)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0862516Z   - Downloading sebastian/exporter (6.3.2)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0864640Z   - Downloading sebastian/environment (7.2.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0866956Z   - Downloading sebastian/diff (6.0.2)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0869132Z   - Downloading sebastian/comparator (6.3.3)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0871143Z   - Downloading sebastian/code-unit (3.0.3)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0873393Z   - Downloading sebastian/cli-parser (3.0.2)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0875962Z   - Downloading phpunit/php-timer (7.0.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0878424Z   - Downloading phpunit/php-text-template (4.0.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0880407Z   - Downloading phpunit/php-invoker (5.0.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0882611Z   - Downloading phpunit/php-file-iterator (5.1.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0884989Z   - Downloading theseer/tokenizer (1.3.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0887537Z   - Downloading sebastian/lines-of-code (3.0.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0889514Z   - Downloading sebastian/complexity (4.0.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0891637Z   - Downloading sebastian/code-unit-reverse-lookup (4.0.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0893823Z   - Downloading phpunit/php-code-coverage (11.0.12)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0896628Z   - Downloading phar-io/version (3.2.1)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0898819Z   - Downloading phar-io/manifest (2.0.4)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0901294Z   - Downloading myclabs/deep-copy (1.14.0)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:14.0903421Z   - Downloading phpunit/phpunit (11.5.58)
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4127591Z   - Installing dasprid/enum (1.0.7): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4146768Z   - Installing bacon/bacon-qr-code (v3.0.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4154564Z   - Installing composer/ca-bundle (1.6.2): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4162767Z   - Installing doctrine/inflector (2.1.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4194676Z   - Installing doctrine/lexer (3.0.3): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4209222Z   - Installing dragonmantank/cron-expression (v3.6.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4257196Z   - Installing symfony/deprecation-contracts (v3.8.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4271265Z   - Installing psr/container (2.0.2): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4272373Z   - Installing fakerphp/faker (v1.24.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4273546Z   - Installing symfony/polyfill-php83 (v1.44.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4299409Z   - Installing symfony/polyfill-mbstring (v1.44.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4302506Z   - Installing symfony/http-foundation (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4306369Z   - Installing fruitcake/php-cors (v1.4.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4310016Z   - Installing symfony/polyfill-php80 (v1.43.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4313332Z   - Installing psr/http-message (2.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4336842Z   - Installing psr/http-client (1.0.3): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4356975Z   - Installing ralouphie/getallheaders (3.0.3): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4376830Z   - Installing psr/http-factory (1.1.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4377783Z   - Installing guzzlehttp/psr7 (2.13.7): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4378626Z   - Installing guzzlehttp/promises (2.6.2): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4379513Z   - Installing guzzlehttp/guzzle (7.18.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4380425Z   - Installing guzzlehttp/uri-template (v1.0.11): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4381449Z   - Installing symfony/polyfill-intl-normalizer (v1.43.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4382499Z   - Installing symfony/polyfill-intl-grapheme (v1.44.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4383466Z   - Installing symfony/polyfill-ctype (v1.37.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4383958Z   - Installing symfony/string (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4384453Z   - Installing symfony/service-contracts (v3.8.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4384944Z   - Installing symfony/console (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4385409Z   - Installing nunomaduro/termwind (v2.4.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4386578Z   - Installing voku/portable-ascii (2.1.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4387816Z   - Installing phpoption/phpoption (1.10.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4388815Z   - Installing graham-campbell/result-type (v1.2.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4389781Z   - Installing vlucas/phpdotenv (v5.8.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4390693Z   - Installing symfony/css-selector (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4391735Z   - Installing tijsverkoyen/css-to-inline-styles (v2.4.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4449723Z   - Installing symfony/var-dumper (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4452640Z   - Installing symfony/polyfill-uuid (v1.43.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4455776Z   - Installing symfony/uid (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4459174Z   - Installing symfony/routing (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4462267Z   - Installing symfony/process (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4466242Z   - Installing symfony/polyfill-php85 (v1.44.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4469332Z   - Installing symfony/polyfill-php84 (v1.43.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4472304Z   - Installing symfony/polyfill-intl-idn (v1.43.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4475417Z   - Installing symfony/mime (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4479118Z   - Installing psr/event-dispatcher (1.0.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4482104Z   - Installing symfony/event-dispatcher-contracts (v3.8.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4485239Z   - Installing symfony/event-dispatcher (v7.4.17): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4488682Z   - Installing psr/log (3.0.2): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4491527Z   - Installing egulias/email-validator (4.0.5): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4494663Z   - Installing symfony/mailer (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4497955Z   - Installing symfony/error-handler (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4500935Z   - Installing symfony/http-kernel (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4504011Z   - Installing symfony/finder (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4507724Z   - Installing ramsey/collection (2.1.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4510718Z   - Installing brick/math (0.14.8): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4513768Z   - Installing ramsey/uuid (4.10.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4516925Z   - Installing psr/simple-cache (3.0.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4519968Z   - Installing symfony/translation-contracts (v3.8.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4522914Z   - Installing symfony/translation (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4526278Z   - Installing symfony/polyfill-time (v1.42.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4529718Z   - Installing psr/clock (1.0.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4532874Z   - Installing symfony/clock (v7.4.21): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4536376Z   - Installing carbonphp/carbon-doctrine-types (3.2.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4539627Z   - Installing nesbot/carbon (3.15.2): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4542861Z   - Installing monolog/monolog (3.13.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4546364Z   - Installing league/uri-interfaces (7.10.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4549534Z   - Installing league/uri (7.10.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4552836Z   - Installing league/mime-type-detection (1.17.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4555961Z   - Installing league/flysystem-local (3.35.3): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4559082Z   - Installing league/flysystem (3.36.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4562009Z   - Installing nette/utils (v4.1.6): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4565154Z   - Installing nette/schema (v1.4.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4568442Z   - Installing dflydev/dot-access-data (v3.0.3): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4571691Z   - Installing league/config (v1.2.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4574717Z   - Installing league/commonmark (2.10.12): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4578153Z   - Installing laravel/serializable-closure (v2.2.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4581058Z   - Installing laravel/prompts (v0.3.29): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4584200Z   - Installing laravel/framework (v12.77.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4587619Z   - Installing laravel/pail (v1.3.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4591270Z   - Installing laravel/pint (v1.30.4): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4616836Z   - Installing symfony/yaml (v7.4.26): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4627119Z   - Installing laravel/sail (v1.72.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4627885Z   - Installing nikic/php-parser (v5.10.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4628599Z   - Installing psy/psysh (v0.12.24): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4629323Z   - Installing laravel/tinker (v2.11.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4630410Z   - Installing hamcrest/hamcrest-php (v3.0.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4631156Z   - Installing mockery/mockery (1.6.15): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4631869Z   - Installing filp/whoops (2.19.4): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4632614Z   - Installing nunomaduro/collision (v8.9.6): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4633427Z   - Installing staabm/side-effects-detector (1.0.5): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4634181Z   - Installing sebastian/version (5.0.2): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4634896Z   - Installing sebastian/type (5.1.3): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4635626Z   - Installing sebastian/recursion-context (6.0.3): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4636804Z   - Installing sebastian/object-reflector (4.0.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4640002Z   - Installing sebastian/object-enumerator (6.0.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4644099Z   - Installing sebastian/global-state (7.0.2): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4647147Z   - Installing sebastian/exporter (6.3.2): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4650718Z   - Installing sebastian/environment (7.2.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4653690Z   - Installing sebastian/diff (6.0.2): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4657109Z   - Installing sebastian/comparator (6.3.3): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4660208Z   - Installing sebastian/code-unit (3.0.3): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4664014Z   - Installing sebastian/cli-parser (3.0.2): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4667454Z   - Installing phpunit/php-timer (7.0.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4670771Z   - Installing phpunit/php-text-template (4.0.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4674474Z   - Installing phpunit/php-invoker (5.0.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4678309Z   - Installing phpunit/php-file-iterator (5.1.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4681155Z   - Installing theseer/tokenizer (1.3.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4684397Z   - Installing sebastian/lines-of-code (3.0.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4687971Z   - Installing sebastian/complexity (4.0.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4691131Z   - Installing sebastian/code-unit-reverse-lookup (4.0.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4694223Z   - Installing phpunit/php-code-coverage (11.0.12): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4697452Z   - Installing phar-io/version (3.2.1): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4700694Z   - Installing phar-io/manifest (2.0.4): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4703791Z   - Installing myclabs/deep-copy (1.14.0): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:17.4707420Z   - Installing phpunit/phpunit (11.5.58): Extracting archive
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:18.7034034Z Generating autoload files
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.4721164Z > Illuminate\Foundation\ComposerScripts::postAutoloadDump
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.4851188Z > @php artisan package:discover --ansi
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6604170Z 
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6605144Z   ^[[37;44m INFO ^[[39;49m Discovering packages.  
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6606241Z 
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6650613Z   laravel/pail ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6663630Z   laravel/sail ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6676263Z   laravel/tinker ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6688832Z   nesbot/carbon ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6700247Z   nunomaduro/collision ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6711998Z   nunomaduro/termwind ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6714815Z 
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6899500Z 83 packages you are using are looking for funding.
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.6900329Z Use the `composer fund` command to find out more!
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.8789974Z 
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.8791143Z    INFO  Application key set successfully.  
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:19.8791602Z 
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:22.7919352Z 
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:22.7920151Z added 87 packages in 3s
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:22.9355775Z 
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:22.9356593Z > build
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:22.9357044Z > vite build
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:22.9357295Z 
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:23.3031035Z ^[[36mvite v6.4.6 ^[[32mbuilding for production...^[[36m^[[39m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:23.3527255Z transforming...
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:23.8117433Z ^[[32m✓^[[39m 62 modules transformed.
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:23.8812243Z rendering chunks...
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:23.8999692Z computing gzip size...
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:23.9070300Z ^[[2mpublic/build/^[[22m^[[32mmanifest.json            ^[[39m^[[1m^[[2m 0.27 kB^[[22m^[[1m^[[22m^[[2m │ gzip:  0.15 kB^[[22m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:23.9072162Z ^[[2mpublic/build/^[[22m^[[2massets/^[[22m^[[35mapp-DEw42ZSo.css  ^[[39m^[[1m^[[2m84.25 kB^[[22m^[[1m^[[22m^[[2m │ gzip: 14.49 kB^[[22m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:23.9074559Z ^[[2mpublic/build/^[[22m^[[2massets/^[[22m^[[36mapp-ChHa6rzi.js   ^[[39m^[[1m^[[2m79.77 kB^[[22m^[[1m^[[22m^[[2m │ gzip: 28.81 kB^[[22m
+phpunit-tests	Install Composer & NPM dependencies and build Vite assets	2026-12-20T12:29:23.9075791Z ^[[32m✓ built in 579ms^[[39m
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	﻿2026-12-20T12:29:23.9466615Z ##[group]Run ./vendor/bin/phpunit --testsuite=Unit --coverage-html=coverage-html --coverage-clover=coverage.xml --coverage-text=coverage-summary.txt --log-junit=unit-junit.xml
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:23.9467994Z ^[[36;1m./vendor/bin/phpunit --testsuite=Unit --coverage-html=coverage-html --coverage-clover=coverage.xml --coverage-text=coverage-summary.txt --log-junit=unit-junit.xml^[[0m
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:23.9468758Z ^[[36;1mcat coverage-summary.txt^[[0m
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:23.9507412Z shell: /usr/bin/bash -e {0}
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:23.9507665Z env:
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:23.9507867Z   COMPOSER_PROCESS_TIMEOUT: 0
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:23.9508125Z   COMPOSER_NO_INTERACTION: 1
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:23.9508385Z   COMPOSER_NO_AUDIT: 1
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:23.9508594Z ##[endgroup]
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:24.0539685Z PHPUnit 11.5.58 by Sebastian Bergmann and contributors.
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:24.0540517Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:24.0540991Z Runtime:       PHP 8.3.38 with PCOV 1.0.12
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:24.0542610Z Configuration: /home/runner/work/SoftwareTesting/SoftwareTesting/cgv-web/phpunit.xml
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:29:24.0543762Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:06.8611234Z ........................................................          56 / 56 (100%)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:06.8612535Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:06.8613260Z Time: 00:42.806, Memory: 60.50 MB
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:06.8613619Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:06.8613848Z OK (56 tests, 120 assertions)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:06.8614153Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.3150154Z Generating code coverage report in Clover XML format ... done [00:00.453]
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.3150815Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6171334Z Generating code coverage report in HTML format ... done [00:00.302]
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6398682Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6398741Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6399351Z Code Coverage Report:
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6399859Z   2026-12-20 19:30:07
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6400066Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6400200Z  Summary:
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6400515Z   Classes:  2.00% (1/50)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6400900Z   Methods: 12.53% (48/383)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6401271Z   Lines:   12.27% (1059/8629)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6401526Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6401768Z App\Mail\TicketConfirmationMail
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6402291Z   Methods: 100.00% ( 3/ 3)   Lines: 100.00% ( 11/ 11)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6402803Z App\Models\ChiTietCombo
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6403221Z   Methods:  50.00% ( 1/ 2)   Lines:  50.00% (  1/  2)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6403589Z App\Models\DonHang
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6403919Z   Methods:  66.67% ( 8/12)   Lines:  69.23% (  9/ 13)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6404277Z App\Models\KhachHang
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6404606Z   Methods:  33.33% ( 1/ 3)   Lines:  25.00% (  1/  4)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6404977Z App\Models\PhongChieu
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6405302Z   Methods:  66.67% ( 2/ 3)   Lines:  66.67% (  2/  3)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6405669Z App\Models\SuatChieu
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6406400Z   Methods:  36.36% ( 4/11)   Lines:  10.26% (  4/ 39)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6406959Z App\Models\ThamSo
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6407469Z   Methods:  40.00% ( 2/ 5)   Lines:  15.79% (  3/ 19)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6408112Z App\Models\TheHoiVien
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6408651Z   Methods:  50.00% ( 1/ 2)   Lines:  50.00% (  1/  2)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6409284Z App\Models\Ve
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6409896Z   Methods:  25.00% ( 1/ 4)   Lines:  25.00% (  1/  4)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6410477Z App\Models\Voucher
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6410922Z   Methods:   0.00% ( 0/ 5)   Lines:  34.43% ( 21/ 61)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6411419Z App\Providers\AppServiceProvider
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6411802Z   Methods:  50.00% ( 1/ 2)   Lines:  96.83% ( 61/ 63)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6412244Z App\Repositories\BangGiaKhuyenMaiRepository
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6412664Z   Methods:  12.50% ( 3/24)   Lines:  28.03% ( 44/157)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6413081Z App\Repositories\DonHangVeRepository
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6413734Z   Methods:  20.00% ( 3/15)   Lines:  31.60% ( 79/250)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6414149Z App\Repositories\KhachHangRepository
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6414540Z   Methods:   7.14% ( 1/14)   Lines:  12.50% ( 15/120)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6414940Z App\Repositories\PhimRepository
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6415304Z   Methods:  16.67% ( 1/ 6)   Lines:   4.17% (  1/ 24)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6416183Z App\Repositories\PhongGheRepository
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6416574Z   Methods:  20.00% ( 2/10)   Lines:   1.61% (  2/124)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6416993Z App\Repositories\SuatChieuRepository
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6417374Z   Methods:  18.18% ( 2/11)   Lines:  15.93% ( 29/182)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6417741Z App\Services\AuthService
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6418078Z   Methods:  22.22% ( 4/18)   Lines:   8.39% ( 48/572)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6418445Z App\Services\BookingService
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6418791Z   Methods:   8.33% ( 1/12)   Lines:  69.88% (464/664)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6419199Z App\Services\CinemaAdminService
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6419600Z   Methods:  21.05% ( 4/19)   Lines:  14.12% ( 72/510)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6419933Z App\Services\InventoryService
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6420238Z   Methods:   0.00% ( 0/ 5)   Lines:  26.45% ( 32/121)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6420570Z App\Services\OperationsService
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6420879Z   Methods:   6.25% ( 1/16)   Lines:  14.20% (148/1042)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6421201Z App\Services\PayosService
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6421486Z   Methods:   3.45% ( 1/29)   Lines:   0.12% (  1/869)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6421783Z App\Support\CgvFormat
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T12:30:07.6422057Z   Methods:   8.33% ( 1/12)   Lines:   4.02% (  9/224)
+phpunit-tests	Run Feature Regression Test Suite	﻿2026-12-20T12:30:07.6453775Z ##[group]Run php artisan test --testsuite=Feature
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:07.6454192Z ^[[36;1mphp artisan test --testsuite=Feature^[[0m
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:07.6492135Z shell: /usr/bin/bash -e {0}
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:07.6492388Z env:
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:07.6492599Z   COMPOSER_PROCESS_TIMEOUT: 0
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:07.6492861Z   COMPOSER_NO_INTERACTION: 1
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:07.6493110Z   COMPOSER_NO_AUDIT: 1
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:07.6493322Z ##[endgroup]
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9042393Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9043480Z    PASS  Tests\Feature\CgvRoutesAndRulesTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9050145Z   ✓ all 21 screens render successfully                                   2.52s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9056391Z   ✓ booking and refund update seat inventory atomically                  0.63s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9061761Z   ✓ schedule conflict rb1 rejects overlap and csv export works           0.65s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9067129Z   ✓ auth pos concessions checkin and admin actions persist to db         0.62s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9072631Z   ✓ payos vietqr checkout and polling finalize order idempotently        0.78s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9078176Z   ✓ payos webhook signature validation and pos concessions qr            0.62s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9083440Z   ✓ zero amount voucher clears payos qr and completes free order         0.71s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9089362Z   ✓ payos slow api retry duplicate code recovery and unpaid submit guar… 0.83s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9094400Z   ✓ auth login rejection and password reset flow                         0.58s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9099963Z   ✓ unknown ticket refund and checkin and duplicate checkin guards       0.69s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9105099Z   ✓ admin pricing filters duplicate rule guard and room delete           0.65s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9110572Z   ✓ domain sync gold member and age ratings render                       1.16s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:19.9115657Z   ✓ admin controls every website feature end to end                      1.53s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:20.5947163Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:20.5947989Z    PASS  Tests\Feature\ExampleTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:20.5955311Z   ✓ unauthenticated root redirects to login and authenticated home retu… 0.69s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:25.3276923Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:25.3277814Z    PASS  Tests\Feature\RefundAndLatePaymentTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:25.3284476Z   ✓ per ticket partial refund and then remaining ticket refund with gia… 0.69s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:25.3290525Z   ✓ partial refund allows unscanned seat when sibling seat already chec… 0.67s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:25.3296090Z   ✓ late payos webhook after hold expired flags needs refund idempotent… 0.84s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:25.3304106Z   ✓ payos payout auto refunds late payment and manual payout handles ap… 0.76s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:25.3312672Z   ✓ sandbox gateway late payment and manager threshold and admin report… 0.92s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:25.3319304Z   ✓ payos citad bank code normalizes to napas bin and remembers custome… 0.85s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:31.4250257Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:31.4250975Z    PASS  Tests\Feature\Sprint1AuthTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:31.4258836Z   ✓ tk01 first screen redirects guests to empty login and allows auth p… 0.62s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:31.4265267Z   ✓ tk02 tk03 email registration optional phone and duplicate checks     0.58s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:31.4271616Z   ✓ tk04 tk05 otp masking edit email expiry replacement and attempt lim… 0.64s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:31.4278068Z   ✓ tk06 tk07 login verification guard and password reset single use     0.65s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:31.4284284Z   ✓ tk08 tk09 session isolation logout no cache and strict role permiss… 1.68s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:31.4290623Z   ✓ tk04 mail failure does not claim otp was sent and rolls back         0.57s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:31.4296724Z   ✓ logout via get and expired csrf post clears session cleanly          0.57s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:31.4302890Z   ✓ staff email management and dual identifier login with single passwo… 0.78s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:36.5646354Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:36.5647107Z    PASS  Tests\Feature\Sprint2MovieDiscoveryTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:36.5655080Z   ✓ ph01 explore shows showing upcoming search cinema tickets and condi… 0.79s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:36.5661453Z   ✓ ph02 search filter empty state keeps keyword and back link retains…  0.96s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:36.5668094Z   ✓ ph03 movie detail metadata trailer playback and hide when missing    0.79s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:36.5674266Z   ✓ ph04 cinema or movie first updates by cinema and vn timezone         1.06s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:36.5680672Z   ✓ ph05 sold out past and closed showtimes block booking and redirect   0.86s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:36.5686686Z   ✓ ph06 mobile navigation accessible filter close and live alerts       0.68s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:41.5477342Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:41.5478141Z    PASS  Tests\Feature\Sprint3DateSelectionTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:41.5485075Z   ✓ ng01 seven day strip uses vietnam today and renders navigation cont… 0.68s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:41.5492360Z   ✓ ng02 selecting date preserves movie cinema format and supports part… 0.80s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:41.5499056Z   ✓ ng03 empty date remains selectable does not auto switch and suggest… 0.81s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:41.5505245Z   ✓ ng04 today past and sold out shows lock booking while tomorrow rema… 0.78s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:41.5511858Z   ✓ ng05 returning from seats or reloading preserves context and past s… 1.00s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:41.5518552Z   ✓ ng06 custom date picker locks past dates and handles dates beyond s… 0.91s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:44.3463200Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:44.3464042Z    PASS  Tests\Feature\Sprint4CinemaComparisonTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:44.3472098Z   ✓ rp01 cinema directory lists name area address filters and shows cin… 1.07s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:44.3478628Z   ✓ rp02 groups showtimes by cinema and format with start end audio and… 0.91s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:44.3484703Z   ✓ rp03 clicking 1930 confirms movie cinema date time room and opens d… 0.82s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:50.0770259Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:50.0771083Z    PASS  Tests\Feature\Sprint5SeatSelectionCheckoutTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:50.0778813Z   ✓ gh01 seat map renders screen rows legends non color symbols and tie… 0.65s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:50.0785221Z   ✓ gh02 hold persists server order blocks concurrent hold and reports…  0.62s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:50.0791955Z   ✓ gh03 timer does not extend on reload or back and expired hold relea… 0.80s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:50.0798566Z   ✓ gh04 skip and edit combos and voucher validation reasons update tot… 0.64s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:50.0804734Z   ✓ gh05 pricing covers day time cinema format tier and matches across…  0.87s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:50.0811623Z   ✓ gh06 checkout review shows full details supports edit and keeps sin… 0.74s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:50.0818048Z   ✓ fresh entry starts without preselected seats combos or voucher       0.77s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:50.0823921Z   ✓ unsaved customer sees promotions link hint under voucher input       0.64s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:56.1827811Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:56.1828638Z    PASS  Tests\Feature\Sprint6PaymentTicketsCheckinTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:56.1836626Z   ✓ tt01 displays method amount order redirects to sandbox and cancel r… 0.87s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:56.1842876Z   ✓ tt02 server verifies amount and signature and is idempotent on dupl… 0.65s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:56.1849697Z   ✓ tt03 renders failed and pending states maintains seat on pending an… 0.83s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:56.1856120Z   ✓ ve01 tickets render distinct qr per seat persist after relogin and…  0.83s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:56.1862551Z   ✓ ve02 sends confirmation email with order details and resends withou… 0.62s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:56.1869268Z   ✓ ve03 checkin marks single seat only allows sibling and rejects bad…  0.79s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:56.1875427Z   ✓ ve04 customer support rules and staff refund enforces permission sh… 0.79s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:56.1881860Z   ✓ ve05 resend ticket email accepts custom recipient and surfaces smtp… 0.72s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:59.6071957Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:59.6073027Z    PASS  Tests\Feature\Sprint7PostPurchaseTicketsTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:59.6081295Z   ✓ ls01 splits upcoming and history shows card metadata and hides qr f… 0.95s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:59.6088906Z   ✓ ls02 email ticket link survives session expiry and switches between… 0.81s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:59.6096853Z   ✓ ls03 support request tracking code staff progress update and refund… 0.91s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:30:59.6104364Z   ✓ ls05 payment history is displayed on tickets page and scoped to cus… 0.75s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1926535Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1927357Z    PASS  Tests\Feature\Sprint8OperationsAndMemberTest
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1934505Z   ✓ vh01 manages movies cinemas rooms schedules with cleanup overlap an… 0.85s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1940376Z   ✓ vh02 pricing dates affect only new orders and maintenance seats blo… 0.63s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1945670Z   ✓ vh03 pos shares web seat pricing prints receipt and reconciles shif… 0.79s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1951572Z   ✓ vh04 reports filter correctly lookup pending orders and match expor… 0.86s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1957060Z   ✓ hv01 profile email change requires otp and payment retry refund kee… 0.70s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1962435Z   ✓ vh05 combo recipe stock in sales deduction and shift inventory audi… 0.62s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1968052Z   ✓ hv02 vip only vouchers block regular and gold accounts from saving…  0.85s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1976121Z   ✓ admin member tier updates unconditionally by points on recalculate…  0.59s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1984647Z   ✓ expired vouchers are hidden from promotions and cannot be saved      0.68s  
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1986716Z 
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1997311Z   Tests:    72 passed (1596 assertions)
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1997676Z   Duration: 58.32s
+phpunit-tests	Run Feature Regression Test Suite	2026-12-20T12:31:06.1997837Z 
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	﻿2026-12-20T12:31:06.2344056Z ##[group]Run actions/upload-artifact@v4
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2344380Z with:
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2344620Z   name: bao-cao-kiem-thu-phpunit-coverage
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2345143Z   path: cgv-web/coverage-html/
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	cgv-web/coverage.xml
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	cgv-web/coverage-summary.txt
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	cgv-web/unit-junit.xml
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2345663Z   if-no-files-found: warn
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2346070Z   compression-level: 6
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2346303Z   overwrite: false
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2346524Z   include-hidden-files: false
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2346756Z env:
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2346946Z   COMPOSER_PROCESS_TIMEOUT: 0
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2347191Z   COMPOSER_NO_INTERACTION: 1
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2347424Z   COMPOSER_NO_AUDIT: 1
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.2347632Z ##[endgroup]
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.4019855Z (node:3291) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.4021106Z (Use `node --trace-deprecation ...` to show where the warning was created)
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.4287867Z Multiple search paths detected. Calculating the least common ancestor of all paths
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.4292147Z The least common ancestor is /home/runner/work/SoftwareTesting/SoftwareTesting/cgv-web. This will be the root directory of the artifact
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.4293859Z With the provided path, there will be 92 files uploaded
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.4295381Z Artifact name is valid!
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.4296658Z Root directory input is valid!
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:06.8944221Z Beginning upload of artifact content to blob storage
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:07.0925009Z (node:3291) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:07.6646768Z Uploaded bytes 863586
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:07.7388191Z Finished uploading artifact content to blob storage!
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:07.7389592Z SHA256 digest of uploaded artifact zip is f1f54fea9d14e2730eeb212ec4d99dd02879af2833446e0744eefb23cb532cb2
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:07.7390894Z Finalizing artifact upload
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:08.0959743Z Artifact bao-cao-kiem-thu-phpunit-coverage.zip successfully finalized. Artifact ID 17364964397
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:08.0961864Z Artifact bao-cao-kiem-thu-phpunit-coverage has been successfully uploaded! Final size is 863586 bytes. Artifact ID is 17364964397
+phpunit-tests	Upload PHPUnit Coverage & JUnit Artifacts	2026-12-20T12:31:08.0967511Z Artifact download URL: https://github.com/wiksgods/SoftwareTesting/actions/runs/50625203153/artifacts/17364964397
+phpunit-tests	Post Setup Node.js 22	﻿2026-12-20T12:31:08.1228741Z Post job cleanup.
+phpunit-tests	Post Setup Node.js 22	2026-12-20T12:31:08.2544939Z (node:3304) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+phpunit-tests	Post Setup Node.js 22	2026-12-20T12:31:08.2546243Z (Use `node --trace-deprecation ...` to show where the warning was created)
+phpunit-tests	Post Run actions/checkout@v4	﻿2026-12-20T12:31:08.2766038Z Post job cleanup.
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.3716149Z [command]/usr/bin/git version
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.3762585Z git version 2.56.1
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.3802633Z Temporarily overriding HOME='/home/runner/work/_temp/8f4ec282-fd39-49bc-b4cd-68425c28c414' before making global git config changes
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.3804302Z Adding repository directory to the temporary git global config as a safe directory
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.3808260Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/SoftwareTesting/SoftwareTesting
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.3852418Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.3890242Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.4232337Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.4276445Z http.https://github.com/.extraheader
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.4318954Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.4342346Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.4673577Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+phpunit-tests	Post Run actions/checkout@v4	2026-12-20T12:31:08.4719201Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+phpunit-tests	Complete job	﻿2026-12-20T12:31:08.5232733Z Cleaning up orphan processes
+phpunit-tests	Complete job	2026-12-20T12:31:08.5651510Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

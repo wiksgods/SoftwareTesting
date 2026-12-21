@@ -1,0 +1,788 @@
+playwright-e2e	Set up job	﻿2026-12-20T12:29:06.9708527Z Current runner version: '2.338.2'
+playwright-e2e	Set up job	2026-12-20T12:29:06.9734804Z ##[group]Runner Image Provisioner
+playwright-e2e	Set up job	2026-12-20T12:29:06.9735732Z Hosted Compute Agent
+playwright-e2e	Set up job	2026-12-20T12:29:06.9736396Z Version: 20261207.648
+playwright-e2e	Set up job	2026-12-20T12:29:06.9737053Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+playwright-e2e	Set up job	2026-12-20T12:29:06.9737823Z Build Date: 2026-12-07T12:11:09Z
+playwright-e2e	Set up job	2026-12-20T12:29:06.9738571Z Worker ID: {2884600c-2b5a-4b1b-b027-0fa6d2bd5f11}
+playwright-e2e	Set up job	2026-12-20T12:29:06.9739262Z Region: westus
+playwright-e2e	Set up job	2026-12-20T12:29:06.9739786Z Cloud: Azure
+playwright-e2e	Set up job	2026-12-20T12:29:06.9740379Z ##[endgroup]
+playwright-e2e	Set up job	2026-12-20T12:29:06.9742036Z ##[group]Operating System
+playwright-e2e	Set up job	2026-12-20T12:29:06.9742835Z Ubuntu
+playwright-e2e	Set up job	2026-12-20T12:29:06.9743370Z 26.04.1
+playwright-e2e	Set up job	2026-12-20T12:29:06.9743869Z LTS
+playwright-e2e	Set up job	2026-12-20T12:29:06.9744447Z ##[endgroup]
+playwright-e2e	Set up job	2026-12-20T12:29:06.9745043Z ##[group]Runner Image
+playwright-e2e	Set up job	2026-12-20T12:29:06.9745686Z Image: ubuntu-26.04
+playwright-e2e	Set up job	2026-12-20T12:29:06.9746269Z Version: 20261214.36.1
+playwright-e2e	Set up job	2026-12-20T12:29:06.9747313Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+playwright-e2e	Set up job	2026-12-20T12:29:06.9749096Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+playwright-e2e	Set up job	2026-12-20T12:29:06.9750525Z ##[endgroup]
+playwright-e2e	Set up job	2026-12-20T12:29:06.9751966Z ##[group]GITHUB_TOKEN Permissions
+playwright-e2e	Set up job	2026-12-20T12:29:06.9754166Z Contents: read
+playwright-e2e	Set up job	2026-12-20T12:29:06.9754863Z Metadata: read
+playwright-e2e	Set up job	2026-12-20T12:29:06.9755444Z Packages: read
+playwright-e2e	Set up job	2026-12-20T12:29:06.9756095Z ##[endgroup]
+playwright-e2e	Set up job	2026-12-20T12:29:06.9758169Z Secret source: Actions
+playwright-e2e	Set up job	2026-12-20T12:29:06.9759240Z Cache mode: write
+playwright-e2e	Set up job	2026-12-20T12:29:06.9759956Z Prepare workflow directory
+playwright-e2e	Set up job	2026-12-20T12:29:07.0107635Z Prepare all required actions
+playwright-e2e	Set up job	2026-12-20T12:29:07.0179318Z Getting action download info
+playwright-e2e	Set up job	2026-12-20T12:29:07.4895178Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+playwright-e2e	Set up job	2026-12-20T12:29:07.5990046Z Download action repository 'shivammathur/setup-php@v2' (SHA:c91f2a269170e088f7ac26baf75b2ed61772ce8a)
+playwright-e2e	Set up job	2026-12-20T12:29:07.8667026Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+playwright-e2e	Set up job	2026-12-20T12:29:07.9823057Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+playwright-e2e	Set up job	2026-12-20T12:29:08.1711410Z Complete job name: playwright-e2e
+playwright-e2e	Run actions/checkout@v4	﻿2026-12-20T12:29:08.2589383Z ##[group]Run actions/checkout@v4
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2590302Z with:
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2590782Z   repository: wiksgods/SoftwareTesting
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2594986Z   token: ***
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2595436Z   ssh-strict: true
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2595883Z   ssh-user: git
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2596331Z   persist-credentials: true
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2596823Z   clean: true
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2597271Z   sparse-checkout-cone-mode: true
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2597800Z   fetch-depth: 1
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2598239Z   fetch-tags: false
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2598688Z   show-progress: true
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2599129Z   lfs: false
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2599544Z   submodules: false
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2599997Z   set-safe-directory: true
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2600530Z   allow-unsafe-pr-checkout: false
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.2601303Z ##[endgroup]
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3613842Z Syncing repository: wiksgods/SoftwareTesting
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3616523Z ##[group]Getting Git version info
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3617824Z Working directory is '/home/runner/work/SoftwareTesting/SoftwareTesting'
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3619678Z [command]/usr/bin/git version
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3621360Z git version 2.56.1
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3642044Z ##[endgroup]
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3658931Z Temporarily overriding HOME='/home/runner/work/_temp/2f580f04-1ea0-4a72-9e09-00c2de3911b7' before making global git config changes
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3661402Z Adding repository directory to the temporary git global config as a safe directory
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3666234Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/SoftwareTesting/SoftwareTesting
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3734867Z Deleting the contents of '/home/runner/work/SoftwareTesting/SoftwareTesting'
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3740078Z ##[group]Initializing the repository
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3745653Z [command]/usr/bin/git init /home/runner/work/SoftwareTesting/SoftwareTesting
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3861241Z hint: Using 'master' as the name for the initial branch. This default branch name
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3863548Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3866961Z hint: to use in all of your new repositories, which will suppress this warning,
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3868597Z hint: call:
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3869849Z hint:
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3871005Z hint: 	git config --global init.defaultBranch <name>
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3876822Z hint:
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3878308Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3880314Z hint: 'development'. The just-created branch can be renamed via this command:
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3882079Z hint:
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3883093Z hint: 	git branch -m <name>
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3884195Z hint:
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3885561Z hint: Disable this message with "git config set advice.defaultBranchName false"
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3887776Z Initialized empty Git repository in /home/runner/work/SoftwareTesting/SoftwareTesting/.git/
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3890737Z [command]/usr/bin/git remote add origin https://github.com/wiksgods/SoftwareTesting
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3939636Z ##[endgroup]
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3940990Z ##[group]Disabling automatic garbage collection
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3944815Z [command]/usr/bin/git config --local gc.auto 0
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3997818Z ##[endgroup]
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.3999363Z ##[group]Setting up auth
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.4000557Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.4029514Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.4543385Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.4576497Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.4856932Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.4893183Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.5163623Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.5204129Z ##[endgroup]
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.5205606Z ##[group]Fetching the repository
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:08.5215810Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c2943ac63fb6efd94d57f37ed1a40fbbdbaf0e23:refs/remotes/origin/main
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:09.9059004Z From https://github.com/wiksgods/SoftwareTesting
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:09.9062734Z  * [new ref]         c2943ac63fb6efd94d57f37ed1a40fbbdbaf0e23 -> origin/main
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:09.9069430Z ##[endgroup]
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:09.9072243Z ##[group]Determining the checkout info
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:09.9075300Z ##[endgroup]
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:09.9077467Z [command]/usr/bin/git sparse-checkout disable
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:09.9143558Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:09.9180029Z ##[group]Checking out the ref
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:09.9185374Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:10.0559772Z Switched to a new branch 'main'
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:10.0574482Z branch 'main' set up to track 'origin/main'.
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:10.0601408Z ##[endgroup]
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:10.0673561Z [command]/usr/bin/git log -1 --format=%H
+playwright-e2e	Run actions/checkout@v4	2026-12-20T12:29:10.0698366Z c2943ac63fb6efd94d57f37ed1a40fbbdbaf0e23
+playwright-e2e	Setup PHP 8.3	﻿2026-12-20T12:29:10.2016452Z ##[group]Run shivammathur/setup-php@v2
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:10.2018113Z with:
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:10.2019074Z   php-version: 8.3
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:10.2020557Z   extensions: mbstring, sqlite3, pdo_sqlite, openssl, curl, fileinfo
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:10.2022464Z   coverage: none
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:10.2023492Z   ini-file: production
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:10.2035169Z   github-token: ***
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:10.2036195Z ##[endgroup]
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:10.2480812Z [command]/usr/bin/bash /home/runner/work/_actions/shivammathur/setup-php/v2/src/scripts/run.sh
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:10.2668552Z 
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:10.2669743Z ^[[90;1m==> ^[[0m^[[37;1mSetup PHP^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.1784278Z ^[[32;1m✓ ^[[0m^[[34;1mPHP ^[[0m^[[90;1mInstalled PHP 8.3.38^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.1789608Z 
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.1790466Z ^[[90;1m==> ^[[0m^[[37;1mSetup Extensions^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.2315009Z ^[[32;1m✓ ^[[0m^[[34;1mmbstring ^[[0m^[[90;1mEnabled^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.2346138Z ^[[32;1m✓ ^[[0m^[[34;1msqlite3 ^[[0m^[[90;1mEnabled^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.2363027Z ^[[32;1m✓ ^[[0m^[[34;1mpdo_sqlite ^[[0m^[[90;1mEnabled^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.2394939Z ^[[32;1m✓ ^[[0m^[[34;1mopenssl ^[[0m^[[90;1mEnabled^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.2426368Z ^[[32;1m✓ ^[[0m^[[34;1mcurl ^[[0m^[[90;1mEnabled^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.2458232Z ^[[32;1m✓ ^[[0m^[[34;1mfileinfo ^[[0m^[[90;1mEnabled^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.2459167Z 
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.2459851Z ^[[90;1m==> ^[[0m^[[37;1mSetup Tools^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.5385452Z ^[[32;1m✓ ^[[0m^[[34;1mcomposer ^[[0m^[[90;1mAdded composer 2.11.4^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.5386760Z 
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.5387633Z ^[[90;1m==> ^[[0m^[[37;1mSetup Coverage^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.7664718Z ^[[32;1m✓ ^[[0m^[[34;1mnone ^[[0m^[[90;1mDisabled Xdebug and PCOV^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.7665486Z 
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.7666028Z ^[[90;1m==> ^[[0m^[[37;1mSponsor setup-php^[[0m
+playwright-e2e	Setup PHP 8.3	2026-12-20T12:29:12.7666649Z ^[[32;1m✓ ^[[0m^[[34;1msetup-php ^[[0m^[[90;1mhttps://setup-php.com/sponsor^[[0m
+playwright-e2e	Setup Node.js 22	﻿2026-12-20T12:29:12.7861566Z ##[group]Run actions/setup-node@v4
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.7862118Z with:
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.7862319Z   node-version: 22
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.7862530Z   always-auth: false
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.7862768Z   check-latest: false
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.7865509Z   token: ***
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.7865712Z env:
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.7865909Z   COMPOSER_PROCESS_TIMEOUT: 0
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.7866173Z   COMPOSER_NO_INTERACTION: 1
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.7866413Z   COMPOSER_NO_AUDIT: 1
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.7866624Z ##[endgroup]
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.9858672Z Found in cache @ /opt/hostedtoolcache/node/22.24.0/x64
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.9864235Z (node:2687) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.9865199Z (Use `node --trace-deprecation ...` to show where the warning was created)
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:12.9867770Z ##[group]Environment details
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:16.4041298Z node: v22.24.0
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:16.4042013Z npm: 10.9.9
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:16.4042377Z yarn: 1.22.22
+playwright-e2e	Setup Node.js 22	2026-12-20T12:29:16.4043886Z ##[endgroup]
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	﻿2026-12-20T12:29:16.4181338Z ##[group]Run cp .env.example .env
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4181733Z ^[[36;1mcp .env.example .env^[[0m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4182549Z ^[[36;1mcomposer install --no-interaction --prefer-dist --no-progress^[[0m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4183057Z ^[[36;1mphp artisan key:generate --force^[[0m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4183364Z ^[[36;1mtouch database/database.sqlite^[[0m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4183691Z ^[[36;1mphp artisan migrate:fresh --seed --force^[[0m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4184024Z ^[[36;1mnpm ci --no-audit --no-fund^[[0m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4184286Z ^[[36;1mnpm run build^[[0m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4231032Z shell: /usr/bin/bash -e {0}
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4231305Z env:
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4231510Z   COMPOSER_PROCESS_TIMEOUT: 0
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4231773Z   COMPOSER_NO_INTERACTION: 1
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4232302Z   COMPOSER_NO_AUDIT: 1
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.4232518Z ##[endgroup]
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.5799239Z Installing dependencies from lock file (including require-dev)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.5842291Z Verifying lock file contents can be installed on current platform.
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7158276Z Package operations: 115 installs, 0 updates, 0 removals
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7166672Z   - Downloading dasprid/enum (1.0.7)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7171028Z   - Downloading bacon/bacon-qr-code (v3.0.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7174431Z   - Downloading composer/ca-bundle (1.6.2)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7178017Z   - Downloading doctrine/inflector (2.1.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7180955Z   - Downloading doctrine/lexer (3.0.3)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7185040Z   - Downloading dragonmantank/cron-expression (v3.6.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7188859Z   - Downloading symfony/deprecation-contracts (v3.8.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7192656Z   - Downloading psr/container (2.0.2)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7196364Z   - Downloading fakerphp/faker (v1.24.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7199494Z   - Downloading symfony/polyfill-php83 (v1.44.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7203176Z   - Downloading symfony/polyfill-mbstring (v1.44.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7206388Z   - Downloading symfony/http-foundation (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7210078Z   - Downloading fruitcake/php-cors (v1.4.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7212141Z   - Downloading symfony/polyfill-php80 (v1.43.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7214032Z   - Downloading psr/http-message (2.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7216019Z   - Downloading psr/http-client (1.0.3)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7218497Z   - Downloading ralouphie/getallheaders (3.0.3)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7220449Z   - Downloading psr/http-factory (1.1.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7223061Z   - Downloading guzzlehttp/psr7 (2.13.7)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7224978Z   - Downloading guzzlehttp/promises (2.6.2)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7226873Z   - Downloading guzzlehttp/guzzle (7.18.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7228706Z   - Downloading guzzlehttp/uri-template (v1.0.11)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7230589Z   - Downloading symfony/polyfill-intl-normalizer (v1.43.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7232606Z   - Downloading symfony/polyfill-intl-grapheme (v1.44.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7234375Z   - Downloading symfony/polyfill-ctype (v1.37.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7236122Z   - Downloading symfony/string (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7238095Z   - Downloading symfony/service-contracts (v3.8.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7239958Z   - Downloading symfony/console (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7242658Z   - Downloading nunomaduro/termwind (v2.4.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7245304Z   - Downloading voku/portable-ascii (2.1.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7247730Z   - Downloading phpoption/phpoption (1.10.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7250386Z   - Downloading graham-campbell/result-type (v1.2.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7252913Z   - Downloading vlucas/phpdotenv (v5.8.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7254659Z   - Downloading symfony/css-selector (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7257492Z   - Downloading tijsverkoyen/css-to-inline-styles (v2.4.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7259041Z   - Downloading symfony/var-dumper (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7261052Z   - Downloading symfony/polyfill-uuid (v1.43.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7262989Z   - Downloading symfony/uid (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7265192Z   - Downloading symfony/routing (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7266935Z   - Downloading symfony/process (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7268878Z   - Downloading symfony/polyfill-php85 (v1.44.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7271329Z   - Downloading symfony/polyfill-php84 (v1.43.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7273216Z   - Downloading symfony/polyfill-intl-idn (v1.43.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7275228Z   - Downloading symfony/mime (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7277335Z   - Downloading psr/event-dispatcher (1.0.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7279304Z   - Downloading symfony/event-dispatcher-contracts (v3.8.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7281163Z   - Downloading symfony/event-dispatcher (v7.4.17)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7283343Z   - Downloading psr/log (3.0.2)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7285993Z   - Downloading egulias/email-validator (4.0.5)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7287671Z   - Downloading symfony/mailer (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7289794Z   - Downloading symfony/error-handler (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7291571Z   - Downloading symfony/http-kernel (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7293984Z   - Downloading symfony/finder (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7296551Z   - Downloading ramsey/collection (2.1.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7299153Z   - Downloading brick/math (0.14.8)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7300824Z   - Downloading ramsey/uuid (4.10.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7303265Z   - Downloading psr/simple-cache (3.0.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7305445Z   - Downloading symfony/translation-contracts (v3.8.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7307052Z   - Downloading symfony/translation (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7308917Z   - Downloading symfony/polyfill-time (v1.42.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7310704Z   - Downloading psr/clock (1.0.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7313092Z   - Downloading symfony/clock (v7.4.21)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7316070Z   - Downloading carbonphp/carbon-doctrine-types (3.2.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7318521Z   - Downloading nesbot/carbon (3.15.2)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7321237Z   - Downloading monolog/monolog (3.13.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7324111Z   - Downloading league/uri-interfaces (7.10.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7325686Z   - Downloading league/uri (7.10.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7327525Z   - Downloading league/mime-type-detection (1.17.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7329261Z   - Downloading league/flysystem-local (3.35.3)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7330939Z   - Downloading league/flysystem (3.36.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7333694Z   - Downloading nette/utils (v4.1.6)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7335160Z   - Downloading nette/schema (v1.4.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7337719Z   - Downloading dflydev/dot-access-data (v3.0.3)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7339182Z   - Downloading league/config (v1.2.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7340907Z   - Downloading league/commonmark (2.10.12)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7343880Z   - Downloading laravel/serializable-closure (v2.2.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7345329Z   - Downloading laravel/prompts (v0.3.29)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7347035Z   - Downloading laravel/framework (v12.77.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7348781Z   - Downloading laravel/pail (v1.3.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7350599Z   - Downloading laravel/pint (v1.30.4)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7352513Z   - Downloading symfony/yaml (v7.4.26)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7354227Z   - Downloading laravel/sail (v1.72.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7356716Z   - Downloading nikic/php-parser (v5.10.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7359243Z   - Downloading psy/psysh (v0.12.24)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7360812Z   - Downloading laravel/tinker (v2.11.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7363609Z   - Downloading hamcrest/hamcrest-php (v3.0.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7365761Z   - Downloading mockery/mockery (1.6.15)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7368304Z   - Downloading filp/whoops (2.19.4)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7369832Z   - Downloading nunomaduro/collision (v8.9.6)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7372554Z   - Downloading staabm/side-effects-detector (1.0.5)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7375155Z   - Downloading sebastian/version (5.0.2)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7376876Z   - Downloading sebastian/type (5.1.3)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7378639Z   - Downloading sebastian/recursion-context (6.0.3)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7380864Z   - Downloading sebastian/object-reflector (4.0.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7383194Z   - Downloading sebastian/object-enumerator (6.0.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7385015Z   - Downloading sebastian/global-state (7.0.2)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7386845Z   - Downloading sebastian/exporter (6.3.2)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7389020Z   - Downloading sebastian/environment (7.2.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7390790Z   - Downloading sebastian/diff (6.0.2)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7393222Z   - Downloading sebastian/comparator (6.3.3)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7394956Z   - Downloading sebastian/code-unit (3.0.3)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7397204Z   - Downloading sebastian/cli-parser (3.0.2)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7399839Z   - Downloading phpunit/php-timer (7.0.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7401561Z   - Downloading phpunit/php-text-template (4.0.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7403848Z   - Downloading phpunit/php-invoker (5.0.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7405997Z   - Downloading phpunit/php-file-iterator (5.1.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7408500Z   - Downloading theseer/tokenizer (1.3.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7410524Z   - Downloading sebastian/lines-of-code (3.0.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7412387Z   - Downloading sebastian/complexity (4.0.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7414649Z   - Downloading sebastian/code-unit-reverse-lookup (4.0.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7416442Z   - Downloading phpunit/php-code-coverage (11.0.12)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7419164Z   - Downloading phar-io/version (3.2.1)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7420887Z   - Downloading phar-io/manifest (2.0.4)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7423944Z   - Downloading myclabs/deep-copy (1.14.0)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:16.7425493Z   - Downloading phpunit/phpunit (11.5.58)
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8123331Z   - Installing dasprid/enum (1.0.7): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8141667Z   - Installing bacon/bacon-qr-code (v3.0.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8148486Z   - Installing composer/ca-bundle (1.6.2): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8202713Z   - Installing doctrine/inflector (2.1.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8232683Z   - Installing doctrine/lexer (3.0.3): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8242655Z   - Installing dragonmantank/cron-expression (v3.6.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8264217Z   - Installing symfony/deprecation-contracts (v3.8.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8265662Z   - Installing psr/container (2.0.2): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8266937Z   - Installing fakerphp/faker (v1.24.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8273537Z   - Installing symfony/polyfill-php83 (v1.44.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8285386Z   - Installing symfony/polyfill-mbstring (v1.44.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8286269Z   - Installing symfony/http-foundation (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8287058Z   - Installing fruitcake/php-cors (v1.4.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8287831Z   - Installing symfony/polyfill-php80 (v1.43.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8288654Z   - Installing psr/http-message (2.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8289353Z   - Installing psr/http-client (1.0.3): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8290040Z   - Installing ralouphie/getallheaders (3.0.3): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8291669Z   - Installing psr/http-factory (1.1.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8294823Z   - Installing guzzlehttp/psr7 (2.13.7): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8297061Z   - Installing guzzlehttp/promises (2.6.2): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8299764Z   - Installing guzzlehttp/guzzle (7.18.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8302606Z   - Installing guzzlehttp/uri-template (v1.0.11): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8305275Z   - Installing symfony/polyfill-intl-normalizer (v1.43.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8387991Z   - Installing symfony/polyfill-intl-grapheme (v1.44.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8390590Z   - Installing symfony/polyfill-ctype (v1.37.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8393997Z   - Installing symfony/string (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8397218Z   - Installing symfony/service-contracts (v3.8.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8402267Z   - Installing symfony/console (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8404431Z   - Installing nunomaduro/termwind (v2.4.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8407219Z   - Installing voku/portable-ascii (2.1.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8423000Z   - Installing phpoption/phpoption (1.10.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8424476Z   - Installing graham-campbell/result-type (v1.2.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8425689Z   - Installing vlucas/phpdotenv (v5.8.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8426781Z   - Installing symfony/css-selector (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8428001Z   - Installing tijsverkoyen/css-to-inline-styles (v2.4.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8429183Z   - Installing symfony/var-dumper (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8430264Z   - Installing symfony/polyfill-uuid (v1.43.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8431328Z   - Installing symfony/uid (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8432555Z   - Installing symfony/routing (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8433620Z   - Installing symfony/process (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8435187Z   - Installing symfony/polyfill-php85 (v1.44.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8436397Z   - Installing symfony/polyfill-php84 (v1.43.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8438615Z   - Installing symfony/polyfill-intl-idn (v1.43.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8441116Z   - Installing symfony/mime (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8443983Z   - Installing psr/event-dispatcher (1.0.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8446407Z   - Installing symfony/event-dispatcher-contracts (v3.8.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8448750Z   - Installing symfony/event-dispatcher (v7.4.17): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8450961Z   - Installing psr/log (3.0.2): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8453676Z   - Installing egulias/email-validator (4.0.5): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8456018Z   - Installing symfony/mailer (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8458395Z   - Installing symfony/error-handler (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8460734Z   - Installing symfony/http-kernel (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8463301Z   - Installing symfony/finder (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8465679Z   - Installing ramsey/collection (2.1.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8468054Z   - Installing brick/math (0.14.8): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8470501Z   - Installing ramsey/uuid (4.10.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8473240Z   - Installing psr/simple-cache (3.0.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8475720Z   - Installing symfony/translation-contracts (v3.8.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8478043Z   - Installing symfony/translation (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8480426Z   - Installing symfony/polyfill-time (v1.42.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8482965Z   - Installing psr/clock (1.0.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8485357Z   - Installing symfony/clock (v7.4.21): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8488021Z   - Installing carbonphp/carbon-doctrine-types (3.2.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8490323Z   - Installing nesbot/carbon (3.15.2): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8492855Z   - Installing monolog/monolog (3.13.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8495297Z   - Installing league/uri-interfaces (7.10.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8497456Z   - Installing league/uri (7.10.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8499850Z   - Installing league/mime-type-detection (1.17.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8502361Z   - Installing league/flysystem-local (3.35.3): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8504787Z   - Installing league/flysystem (3.36.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8507225Z   - Installing nette/utils (v4.1.6): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8509807Z   - Installing nette/schema (v1.4.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8512389Z   - Installing dflydev/dot-access-data (v3.0.3): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8514823Z   - Installing league/config (v1.2.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8517108Z   - Installing league/commonmark (2.10.12): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8519507Z   - Installing laravel/serializable-closure (v2.2.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8522005Z   - Installing laravel/prompts (v0.3.29): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8524383Z   - Installing laravel/framework (v12.77.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8526783Z   - Installing laravel/pail (v1.3.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8529195Z   - Installing laravel/pint (v1.30.4): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8531492Z   - Installing symfony/yaml (v7.4.26): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8534197Z   - Installing laravel/sail (v1.72.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8536616Z   - Installing nikic/php-parser (v5.10.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8539104Z   - Installing psy/psysh (v0.12.24): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8541582Z   - Installing laravel/tinker (v2.11.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8544333Z   - Installing hamcrest/hamcrest-php (v3.0.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8546805Z   - Installing mockery/mockery (1.6.15): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8549314Z   - Installing filp/whoops (2.19.4): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8551921Z   - Installing nunomaduro/collision (v8.9.6): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8554383Z   - Installing staabm/side-effects-detector (1.0.5): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8556662Z   - Installing sebastian/version (5.0.2): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8559021Z   - Installing sebastian/type (5.1.3): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8561495Z   - Installing sebastian/recursion-context (6.0.3): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8564160Z   - Installing sebastian/object-reflector (4.0.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8566504Z   - Installing sebastian/object-enumerator (6.0.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8568891Z   - Installing sebastian/global-state (7.0.2): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8571331Z   - Installing sebastian/exporter (6.3.2): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8574094Z   - Installing sebastian/environment (7.2.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8576503Z   - Installing sebastian/diff (6.0.2): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8578848Z   - Installing sebastian/comparator (6.3.3): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8581169Z   - Installing sebastian/code-unit (3.0.3): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8583973Z   - Installing sebastian/cli-parser (3.0.2): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8586295Z   - Installing phpunit/php-timer (7.0.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8588778Z   - Installing phpunit/php-text-template (4.0.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8591159Z   - Installing phpunit/php-invoker (5.0.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8593746Z   - Installing phpunit/php-file-iterator (5.1.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8596215Z   - Installing theseer/tokenizer (1.3.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8598554Z   - Installing sebastian/lines-of-code (3.0.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8601170Z   - Installing sebastian/complexity (4.0.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8604023Z   - Installing sebastian/code-unit-reverse-lookup (4.0.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8606541Z   - Installing phpunit/php-code-coverage (11.0.12): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8609180Z   - Installing phar-io/version (3.2.1): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8611927Z   - Installing phar-io/manifest (2.0.4): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8614614Z   - Installing myclabs/deep-copy (1.14.0): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:19.8617114Z   - Installing phpunit/phpunit (11.5.58): Extracting archive
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:20.9272017Z Generating autoload files
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.2874240Z > Illuminate\Foundation\ComposerScripts::postAutoloadDump
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.2996196Z > @php artisan package:discover --ansi
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4607834Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4608793Z   ^[[37;44m INFO ^[[39;49m Discovering packages.  
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4609127Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4647023Z   laravel/pail ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4653499Z   laravel/sail ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4659625Z   laravel/tinker ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4664376Z   nesbot/carbon ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4668671Z   nunomaduro/collision ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4672835Z   nunomaduro/termwind ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4674557Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4851020Z 83 packages you are using are looking for funding.
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.4851719Z Use the `composer fund` command to find out more!
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.6634157Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.6634803Z    INFO  Application key set successfully.  
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.6635133Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.8399521Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.8442010Z    INFO  Preparing database.  
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.8442428Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.8556544Z   Creating migration table ...................................... 10.46ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.8557396Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.8617242Z    INFO  Running migrations.  
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.8617571Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.8702382Z   0001_01_01_000000_create_users_table ........................... 7.77ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.8739225Z   0001_01_01_000001_create_cache_table ........................... 2.44ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.8815495Z   0001_01_01_000002_create_jobs_table ............................ 6.43ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.9211465Z   2026_12_01_000001_create_cgv_cinema_tables .................... 37.87ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.9244727Z   2026_12_02_000001_add_trailer_url_to_phim_table ................ 2.09ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.9271584Z   2026_12_02_000002_add_hero_media_mode_to_phim_table ............ 1.47ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.9484346Z   2026_12_12_000002_sprint1_auth_verification ................... 19.44ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.9514039Z   2026_12_12_000003_sprint2_movie_discovery ...................... 1.79ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.9598191Z   2026_12_12_000004_sprint5_seat_hold_and_checkout ............... 4.75ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.9712711Z   2026_12_12_000005_sprint6_payment_tickets_checkin_refund ...... 12.88ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.9780378Z   2026_12_12_000006_sprint7_ticket_management_and_support ........ 5.57ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.9945794Z   2026_12_12_000007_sprint8_operations_inventory_pricing_member . 15.36ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:21.9973415Z   2026_12_17_000001_add_loai_bo_tu_phan_loai_to_phim_table ....... 1.58ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:22.0023164Z   2026_12_18_000001_add_tier_and_customer_saved_vouchers ......... 3.70ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:22.0393564Z   2026_12_18_000002_create_giaodich_and_enhance_refund_columns .. 35.68ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:22.0449007Z   2026_12_18_000003_add_refund_bank_columns_to_khach_hang_table .. 4.46ms DONE
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:22.0458708Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:22.0465605Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:22.0465804Z    INFO  Seeding database.  
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:22.0466117Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:22.0486557Z   Database\Seeders\CgvDatabaseSeeder ................................. RUNNING  
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:23.9031491Z   Database\Seeders\CgvDatabaseSeeder ........................... 1,854 ms DONE  
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:23.9032255Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:28.1309366Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:28.1310044Z added 87 packages in 4s
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:28.2759402Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:28.2759909Z > build
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:28.2760355Z > vite build
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:28.2760604Z 
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:29.0891463Z ^[[36mvite v6.4.6 ^[[32mbuilding for production...^[[36m^[[39m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:29.1538576Z transforming...
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:29.6005627Z ^[[32m✓^[[39m 62 modules transformed.
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:29.6677588Z rendering chunks...
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:29.6842084Z computing gzip size...
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:29.7388866Z ^[[2mpublic/build/^[[22m^[[32mmanifest.json            ^[[39m^[[1m^[[2m 0.27 kB^[[22m^[[1m^[[22m^[[2m │ gzip:  0.15 kB^[[22m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:29.7390202Z ^[[2mpublic/build/^[[22m^[[2massets/^[[22m^[[35mapp-DEw42ZSo.css  ^[[39m^[[1m^[[2m84.25 kB^[[22m^[[1m^[[22m^[[2m │ gzip: 14.49 kB^[[22m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:29.7391399Z ^[[2mpublic/build/^[[22m^[[2massets/^[[22m^[[36mapp-ChHa6rzi.js   ^[[39m^[[1m^[[2m79.77 kB^[[22m^[[1m^[[22m^[[2m │ gzip: 28.81 kB^[[22m
+playwright-e2e	Prepare CGV Laravel App & SQLite Database	2026-12-20T12:29:29.7393781Z ^[[32m✓ built in 623ms^[[39m
+playwright-e2e	Install Playwright & Chromium	﻿2026-12-20T12:29:29.7772946Z ##[group]Run npm install --no-audit --no-fund
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:29.7773381Z ^[[36;1mnpm install --no-audit --no-fund^[[0m
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:29.7773718Z ^[[36;1mnpx playwright install --with-deps chromium^[[0m
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:29.7812282Z shell: /usr/bin/bash -e {0}
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:29.7812544Z env:
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:29.7812742Z   COMPOSER_PROCESS_TIMEOUT: 0
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:29.7812999Z   COMPOSER_NO_INTERACTION: 1
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:29.7813228Z   COMPOSER_NO_AUDIT: 1
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:29.7813440Z ##[endgroup]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:30.3643392Z 
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:30.3643921Z added 3 packages in 527ms
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.1212335Z Installing dependencies...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.1301645Z Switching to root user to install dependencies...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.2680475Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.2753345Z Get:2 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.3310322Z Hit:3 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.3335630Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.3476204Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.3601111Z Get:6 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.3766937Z Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [234 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4080635Z Get:8 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [220 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4145782Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [1021 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4213020Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [228 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4268785Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [822 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4285842Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [186 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4299645Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [147 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4333332Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [34.5 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4347568Z Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [6780 B]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4418234Z Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [864 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4457963Z Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [189 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4473235Z Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [628 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4926644Z Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [127 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4953544Z Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [144 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4960442Z Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse amd64v3 Packages [44.6 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:31.4964366Z Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [8320 B]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:37.9543207Z Fetched 5320 kB in 0s (10.7 MB/s)
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.6551013Z Reading package lists...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.6812852Z Reading package lists...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8378946Z Building dependency tree...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8382627Z Reading state information...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8687743Z libasound2t64 is already the newest version (1.2.15.3-1ubuntu1.3).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8688770Z libatk-bridge2.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8689657Z libatk1.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8690487Z libatspi2.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8691269Z libcairo2 is already the newest version (1.18.4-3).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8692699Z libcups2t64 is already the newest version (2.4.16-1ubuntu1.6).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8693259Z libdbus-1-3 is already the newest version (1.16.2-2ubuntu4.1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8693719Z libdbus-1-3 set to manually installed.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8694199Z libdrm2 is already the newest version (2.4.134-3~ubuntu0.26.04.1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8694746Z libgbm1 is already the newest version (26.2.4-1ubuntu1~26.04.1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8695297Z libglib2.0-0t64 is already the newest version (2.88.0-1ubuntu0.1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8695766Z libglib2.0-0t64 set to manually installed.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8696244Z libnspr4 is already the newest version (2:4.38.2-1ubuntu1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8696760Z libnss3 is already the newest version (2:3.120-1ubuntu2.2).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8697275Z libx11-6 is already the newest version (2:1.8.13-1ubuntu0.1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8697690Z libx11-6 set to manually installed.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8698076Z libxcb1 is already the newest version (1.17.0-2ubuntu1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8698472Z libxcb1 set to manually installed.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8698899Z libxcomposite1 is already the newest version (1:0.4.6-1build1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8699591Z libxdamage1 is already the newest version (1:1.1.7-1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8700079Z libxext6 is already the newest version (2:1.3.4-1build3).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8700463Z libxext6 set to manually installed.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8700866Z libxfixes3 is already the newest version (1:6.0.0-2build2).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8701330Z libxkbcommon0 is already the newest version (1.13.1-1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8701988Z libxrandr2 is already the newest version (2:1.5.4-1build1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8702521Z xvfb is already the newest version (2:21.1.22-1ubuntu1.3).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8703052Z fonts-noto-color-emoji is already the newest version (2.051-1build1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8703602Z libfontconfig1 is already the newest version (2.17.1-3ubuntu1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8704041Z libfontconfig1 set to manually installed.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8704524Z libfreetype6 is already the newest version (2.14.2+dfsg-1ubuntu0.2).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8704977Z libfreetype6 set to manually installed.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.8705442Z fonts-liberation is already the newest version (1:2.1.5-3build1).
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:38.9235411Z Solving dependencies...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0036240Z The following additional packages will be installed:
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0041304Z   libpangocairo-1.0-0 libpangoft2-1.0-0 xfonts-encodings xfonts-utils
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0048029Z Recommended packages:
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0048535Z   fonts-ipafont-mincho fonts-tlwg-loma
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0379554Z The following NEW packages will be installed:
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0380173Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0384924Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0385367Z   xfonts-utils
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0389469Z The following packages will be upgraded:
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0393739Z   libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0589210Z 3 upgraded, 9 newly installed, 0 to remove and 145 not upgraded.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0589953Z Need to get 22.2 MB of archives.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0590423Z After this operation, 80.2 MB of additional disk space will be used.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0590921Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.0854154Z Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1 [3703 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.1359696Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1 [5656 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.2034226Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-tlwg-loma-otf all 1:0.7.3-1build1 [106 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.2063365Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1 [3169 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.2351967Z Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1 [7863 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.2953835Z Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libpangocairo-1.0-0 amd64 1.57.0-1ubuntu0.1 [29.3 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.2964570Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libpangoft2-1.0-0 amd64 1.57.0-1ubuntu0.1 [52.9 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.2979197Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libpango-1.0-0 amd64 1.57.0-1ubuntu0.1 [236 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.3016296Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodings all 1:1.0.5-0ubuntu3 [576 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.3094708Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.3114604Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:39.3167824Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3028709Z Fetched 22.2 MB in 0s (81.0 MB/s)
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3333951Z Selecting previously unselected package fonts-ipafont-gothic.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3557809Z (Reading database ... 
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3562090Z (Reading database ... 5%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3564544Z (Reading database ... 10%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3568219Z (Reading database ... 15%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3569232Z (Reading database ... 20%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3570343Z (Reading database ... 25%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3571554Z (Reading database ... 30%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3573209Z (Reading database ... 35%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3575114Z (Reading database ... 40%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3576678Z (Reading database ... 45%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.3578314Z (Reading database ... 50%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:40.4089662Z (Reading database ... 55%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:41.0290782Z (Reading database ... 60%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:41.1826543Z (Reading database ... 65%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:41.2934039Z (Reading database ... 70%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:41.3849745Z (Reading database ... 75%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:41.7057549Z (Reading database ... 80%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:43.2903680Z (Reading database ... 85%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:44.1793179Z (Reading database ... 90%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.1168395Z (Reading database ... 95%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.1168975Z (Reading database ... 100%
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.1169759Z (Reading database ... 216763 files and directories currently installed.)
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.1210278Z Preparing to unpack .../00-fonts-ipafont-gothic_00303-23ubuntu1_all.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.1334687Z Unpacking fonts-ipafont-gothic (00303-23ubuntu1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.2024111Z Selecting previously unselected package fonts-freefont-ttf.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.2165969Z Preparing to unpack .../01-fonts-freefont-ttf_20211204+svn4273-4build1_all.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.2172950Z Unpacking fonts-freefont-ttf (20211204+svn4273-4build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.2982832Z Selecting previously unselected package fonts-tlwg-loma-otf.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.3117604Z Preparing to unpack .../02-fonts-tlwg-loma-otf_1%3a0.7.3-1build1_all.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.3125205Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.3352113Z Selecting previously unselected package fonts-unifont.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.3488086Z Preparing to unpack .../03-fonts-unifont_1%3a16.0.04-1build1_all.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.3496857Z Unpacking fonts-unifont (1:16.0.04-1build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.4637164Z Selecting previously unselected package fonts-wqy-zenhei.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.4771658Z Preparing to unpack .../04-fonts-wqy-zenhei_0.9.45-8build1_all.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.4964968Z Unpacking fonts-wqy-zenhei (0.9.45-8build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.5961619Z Preparing to unpack .../05-libpangocairo-1.0-0_1.57.0-1ubuntu0.1_amd64v3.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.5990250Z Unpacking libpangocairo-1.0-0:amd64 (1.57.0-1ubuntu0.1) over (1.57.0-1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.6361157Z Preparing to unpack .../06-libpangoft2-1.0-0_1.57.0-1ubuntu0.1_amd64v3.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.6382617Z Unpacking libpangoft2-1.0-0:amd64 (1.57.0-1ubuntu0.1) over (1.57.0-1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.6756568Z Preparing to unpack .../07-libpango-1.0-0_1.57.0-1ubuntu0.1_amd64v3.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.6780014Z Unpacking libpango-1.0-0:amd64 (1.57.0-1ubuntu0.1) over (1.57.0-1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.7030134Z Selecting previously unselected package xfonts-encodings.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.7166464Z Preparing to unpack .../08-xfonts-encodings_1%3a1.0.5-0ubuntu3_all.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.7172430Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu3) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.7460579Z Selecting previously unselected package xfonts-utils.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.7598194Z Preparing to unpack .../09-xfonts-utils_1%3a7.7+7build1_amd64v3.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.7605220Z Unpacking xfonts-utils (1:7.7+7build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.7977482Z Selecting previously unselected package xfonts-cyrillic.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.8112856Z Preparing to unpack .../10-xfonts-cyrillic_1%3a1.0.5+nmu1build1_all.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.8120223Z Unpacking xfonts-cyrillic (1:1.0.5+nmu1build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.8456168Z Selecting previously unselected package xfonts-scalable.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.8591775Z Preparing to unpack .../11-xfonts-scalable_1%3a1.0.3-1.3build1_all.deb ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.8598417Z Unpacking xfonts-scalable (1:1.0.3-1.3build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9074265Z Setting up libpango-1.0-0:amd64 (1.57.0-1ubuntu0.1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9095469Z Setting up fonts-wqy-zenhei (0.9.45-8build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9240060Z Setting up fonts-freefont-ttf (20211204+svn4273-4build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9257352Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9273504Z Setting up xfonts-encodings (1:1.0.5-0ubuntu3) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9292799Z Setting up fonts-ipafont-gothic (00303-23ubuntu1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9354979Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9368928Z Setting up libpangoft2-1.0-0:amd64 (1.57.0-1ubuntu0.1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9386268Z Setting up libpangocairo-1.0-0:amd64 (1.57.0-1ubuntu0.1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9404976Z Setting up fonts-unifont (1:16.0.04-1build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9422171Z Setting up xfonts-utils (1:7.7+7build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:45.9476323Z Setting up xfonts-cyrillic (1:1.0.5+nmu1build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:46.0286895Z Setting up xfonts-scalable (1:1.0.3-1.3build1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:46.0685830Z Processing triggers for libc-bin (2.43-2ubuntu2.8) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:50.6456581Z Processing triggers for fontconfig (2.17.1-3ubuntu1) ...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:52.4598326Z 
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:52.4598894Z Running kernel seems to be up-to-date.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:52.4599205Z 
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:52.4599356Z Restarting services...
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:52.5507538Z  /etc/needrestart/restart.d/systemd-manager
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.3579964Z  /etc/needrestart/restart.d/systemd-user
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.3872837Z  systemctl restart cron.service multipathd.service php8.5-fpm.service polkit.service systemd-journald.service systemd-networkd.service systemd-resolved.service systemd-udevd.service udisks2.service
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7156220Z 
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7157135Z Service restarts being deferred:
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7157993Z  systemctl restart ModemManager.service
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7158692Z  /etc/needrestart/restart.d/dbus.service
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7159351Z  systemctl restart hosted-compute-agent.service
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7160027Z  systemctl restart networkd-dispatcher.service
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7160677Z  systemctl restart systemd-logind.service
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7161046Z 
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7161307Z No containers need to be restarted.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7161633Z 
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7162285Z User sessions running outdated binaries:
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7163225Z  runner @ user manager: (sd-pam)[1333]
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7284356Z 
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:53.7285232Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:54.5371477Z Downloading Chrome for Testing 161.0.8219.4 (playwright chromium v1260) from https://cdn.playwright.dev/builds/cft/161.0.8219.4/linux64/chrome-linux64.zip
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:54.9584312Z |                                                                                |   0% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:55.1631037Z |■■■■■■■■                                                                        |  10% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:55.3209908Z |■■■■■■■■■■■■■■■■                                                                |  20% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:55.4325581Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:55.5241688Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:55.6186062Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:55.7121414Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:55.8054419Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:55.8949861Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:55.9938437Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:56.1011602Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 207.9 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:58.7147741Z Chrome for Testing 161.0.8219.4 (playwright chromium v1260) downloaded to /home/runner/.cache/ms-playwright/chromium-1260
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:58.7151314Z Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0538424Z |                                                                                |   0% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0578431Z |■■■■■■■■                                                                        |  10% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0603418Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0618847Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0649935Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0671577Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0695323Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0724399Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0733934Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0750173Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.0763050Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.2 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.1460945Z FFmpeg (playwright ffmpeg v1013) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1013
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.1464696Z Downloading Chrome Headless Shell 161.0.8219.4 (playwright chromium-headless-shell v1260) from https://cdn.playwright.dev/builds/cft/161.0.8219.4/linux64/chrome-headless-shell-linux64.zip
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.5564549Z |                                                                                |   0% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.7215789Z |■■■■■■■■                                                                        |  10% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.7821429Z |■■■■■■■■■■■■■■■■                                                                |  20% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.8483388Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.9028938Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:29:59.9763802Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:30:00.0366680Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:30:00.1008590Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:30:00.1693559Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:30:00.2342431Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:30:00.2948885Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 131.6 MiB
+playwright-e2e	Install Playwright & Chromium	2026-12-20T12:30:02.2372213Z Chrome Headless Shell 161.0.8219.4 (playwright chromium-headless-shell v1260) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1260
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	﻿2026-12-20T12:30:02.2612900Z ##[group]Run php cgv-web/artisan serve --host=127.0.0.1 --port=8000 > /tmp/cgv-server.log 2>&1 &
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2613608Z ^[[36;1mphp cgv-web/artisan serve --host=127.0.0.1 --port=8000 > /tmp/cgv-server.log 2>&1 &^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2614046Z ^[[36;1mSERVER_PID=$!^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2614278Z ^[[36;1mfor i in $(seq 1 30); do^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2614736Z ^[[36;1m  if curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:8000/auth/login | grep -q "200"; then^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2615185Z ^[[36;1m    break^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2615386Z ^[[36;1m  fi^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2615574Z ^[[36;1m  sleep 0.5^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2615774Z ^[[36;1mdone^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2615958Z ^[[36;1mcd tests^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2616234Z ^[[36;1mCGV_BASE_URL=http://127.0.0.1:8000 npx playwright test^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2616572Z ^[[36;1mTEST_EXIT=$?^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2616805Z ^[[36;1mkill $SERVER_PID || true^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2617049Z ^[[36;1mexit $TEST_EXIT^[[0m
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2654094Z shell: /usr/bin/bash -e {0}
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2654372Z env:
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2654571Z   COMPOSER_PROCESS_TIMEOUT: 0
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2654824Z   COMPOSER_NO_INTERACTION: 1
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2655058Z   COMPOSER_NO_AUDIT: 1
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:02.2655265Z ##[endgroup]
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:04.0604300Z 
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:04.0605025Z Running 16 tests using 1 worker
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:04.0605845Z 
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:04.6035613Z   ✓   1 api/cgv-api.spec.js:5:3 › CGV Cinemas API & HTTP Endpoint Tests › API-01 [CN1]: Endpoint bảo vệ trả 302 chuyển hướng /auth/login khi chưa đăng nhập (121ms)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:06.1346963Z   ✓   2 api/cgv-api.spec.js:13:3 › CGV Cinemas API & HTTP Endpoint Tests › API-02 [CN2]: API tải lịch chiếu cục bộ /movie/PH01?partial=1 trả về JSON hợp lệ (1.4s)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:07.2902435Z   ✓   3 api/cgv-api.spec.js:31:3 › CGV Cinemas API & HTTP Endpoint Tests › API-03 [CN1]: Phân quyền chặt chẽ — Khách hàng truy cập /admin/movies và /ops/refund bị chặn 403 (1.2s)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:08.1104310Z   ✓   4 api/cgv-api.spec.js:45:3 › CGV Cinemas API & HTTP Endpoint Tests › API-04 [CN3]: API /ops/pos/quote trả về JSON báo giá chính xác cho nhân viên POS (816ms)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:09.0151403Z   ✓   5 api/cgv-api.spec.js:62:3 › CGV Cinemas API & HTTP Endpoint Tests › API-05 [CN4]: Quản lý rạp xuất báo cáo CSV /admin/reports/export-csv trả về 200 text/csv (902ms)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:09.0414397Z   ✓   6 api/cgv-api.spec.js:74:3 › CGV Cinemas API & HTTP Endpoint Tests › API-06 [CN5]: Webhook /payos/webhook và /payment/gateway/webhook từ chối chữ ký không hợp lệ (23ms)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:09.4872756Z   ✓   7 ui/cgv-e2e.spec.js:18:3 › CGV Cinemas UI E2E Tests (Page Object Model - CN1 to CN6) › UI-01 [CN1]: Khách vãng lai bị chuyển hướng về trang Đăng nhập với form rỗng (436ms)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:10.3074210Z   ✓   8 ui/cgv-e2e.spec.js:27:3 › CGV Cinemas UI E2E Tests (Page Object Model - CN1 to CN6) › UI-02 [CN1]: Đăng nhập thất bại khi sai mật khẩu và hiển thị thông báo lỗi cụ thể (817ms)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:11.3987573Z   ✓   9 ui/cgv-e2e.spec.js:35:3 › CGV Cinemas UI E2E Tests (Page Object Model - CN1 to CN6) › UI-03 [CN1]: Khách hàng đăng nhập thành công và vào trang Khám phá phim (1.1s)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:12.4866244Z   ✓  10 ui/cgv-e2e.spec.js:43:3 › CGV Cinemas UI E2E Tests (Page Object Model - CN1 to CN6) › UI-04 [CN2]: Tìm kiếm phim theo từ khóa và lọc phim tại trang Khám phá (1.1s)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:13.7283799Z   ✓  11 ui/cgv-e2e.spec.js:55:3 › CGV Cinemas UI E2E Tests (Page Object Model - CN1 to CN6) › UI-05 [CN2]: Xem chi tiết phim PH01 và lịch chiếu theo cụm rạp tại /schedule (1.2s)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:14.7497322Z   ✓  12 ui/cgv-e2e.spec.js:69:3 › CGV Cinemas UI E2E Tests (Page Object Model - CN1 to CN6) › UI-06 [CN3]: Mở sơ đồ ghế suất SC-101 hiển thị đúng thông tin phòng, màn hình và loại ghế (1.0s)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:16.0091086Z   ✓  13 ui/cgv-e2e.spec.js:82:3 › CGV Cinemas UI E2E Tests (Page Object Model - CN1 to CN6) › UI-07 [CN5]: Xem trang Ưu đãi /promotions và trang Vé của tôi /tickets (1.3s)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:17.1794275Z   ✓  14 ui/cgv-e2e.spec.js:95:3 › CGV Cinemas UI E2E Tests (Page Object Model - CN1 to CN6) › UI-08 [CN4]: Quản lý rạp (QL01) đăng nhập vào Không gian Quản trị Phim, Phòng & Bảng giá (1.2s)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:18.3450774Z   ✓  15 ui/cgv-e2e.spec.js:110:3 › CGV Cinemas UI E2E Tests (Page Object Model - CN1 to CN6) › UI-09 [CN6]: Nhân viên vận hành (NV01) truy cập màn hình POS và Hoàn vé /ops/refund (1.2s)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:19.5067044Z   ✓  16 ui/cgv-e2e.spec.js:123:3 › CGV Cinemas UI E2E Tests (Page Object Model - CN1 to CN6) › UI-10 [CN1]: Đăng xuất xóa phiên làm việc và chặn quay lại trang bảo vệ (1.2s)
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:19.5591260Z 
+playwright-e2e	Run 16 Playwright UI & API Tests against Live Server	2026-12-20T12:30:19.5596090Z   16 passed (15.7s)
+playwright-e2e	Upload Playwright HTML & JUnit Report	﻿2026-12-20T12:30:19.6077210Z ##[group]Run actions/upload-artifact@v4
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6077532Z with:
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6077744Z   name: playwright-ui-api-report
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6078097Z   path: tests/playwright-report/
+playwright-e2e	Upload Playwright HTML & JUnit Report	tests/playwright-results.xml
+playwright-e2e	Upload Playwright HTML & JUnit Report	
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6078500Z   if-no-files-found: warn
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6078739Z   compression-level: 6
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6078950Z   overwrite: false
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6079170Z   include-hidden-files: false
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6079398Z env:
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6079592Z   COMPOSER_PROCESS_TIMEOUT: 0
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6079831Z   COMPOSER_NO_INTERACTION: 1
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6080063Z   COMPOSER_NO_AUDIT: 1
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.6080266Z ##[endgroup]
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.7834867Z (node:4032) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.7835710Z (Use `node --trace-deprecation ...` to show where the warning was created)
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.7920170Z Multiple search paths detected. Calculating the least common ancestor of all paths
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.7925001Z The least common ancestor is /home/runner/work/SoftwareTesting/SoftwareTesting/tests. This will be the root directory of the artifact
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.7926949Z With the provided path, there will be 2 files uploaded
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.7928248Z Artifact name is valid!
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:19.7928931Z Root directory input is valid!
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:20.1887486Z Beginning upload of artifact content to blob storage
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:20.2261202Z (node:4032) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:20.6978077Z Uploaded bytes 205566
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:20.7760340Z Finished uploading artifact content to blob storage!
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:20.7761485Z SHA256 digest of uploaded artifact zip is f4332c43454de594c9440ee89654cde35cf0d19374f9fb2837735b4b43ee2bc8
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:20.7763097Z Finalizing artifact upload
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:21.1643230Z Artifact playwright-ui-api-report.zip successfully finalized. Artifact ID 17365747754
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:21.1645179Z Artifact playwright-ui-api-report has been successfully uploaded! Final size is 205566 bytes. Artifact ID is 17365747754
+playwright-e2e	Upload Playwright HTML & JUnit Report	2026-12-20T12:30:21.1650659Z Artifact download URL: https://github.com/wiksgods/SoftwareTesting/actions/runs/50625203149/artifacts/17365747754
+playwright-e2e	Post Setup Node.js 22	﻿2026-12-20T12:30:21.1839594Z Post job cleanup.
+playwright-e2e	Post Setup Node.js 22	2026-12-20T12:30:21.3060884Z (node:4045) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+playwright-e2e	Post Setup Node.js 22	2026-12-20T12:30:21.3062058Z (Use `node --trace-deprecation ...` to show where the warning was created)
+playwright-e2e	Post Run actions/checkout@v4	﻿2026-12-20T12:30:21.3226451Z Post job cleanup.
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4322152Z [command]/usr/bin/git version
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4371080Z git version 2.56.1
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4415164Z Temporarily overriding HOME='/home/runner/work/_temp/37adf7f5-72e2-4c76-bc19-d882357bd291' before making global git config changes
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4419802Z Adding repository directory to the temporary git global config as a safe directory
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4422092Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/SoftwareTesting/SoftwareTesting
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4466315Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4510484Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4880390Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4909782Z http.https://github.com/.extraheader
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4921276Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.4972747Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.5351570Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+playwright-e2e	Post Run actions/checkout@v4	2026-12-20T12:30:21.5404303Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+playwright-e2e	Complete job	﻿2026-12-20T12:30:21.5845748Z Cleaning up orphan processes
+playwright-e2e	Complete job	2026-12-20T12:30:21.6379882Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,139 @@
+{
+  "BS-28": {
+    "pass": true,
+    "metrics": {
+      "GET /": {
+        "statuses": [
+          200
+        ],
+        "runs_ms": [
+          471.77,
+          466.23,
+          357.74,
+          366.61,
+          386.38,
+          359.73,
+          367.9,
+          387.32,
+          397.1,
+          353.34
+        ],
+        "min_ms": 353.34,
+        "avg_ms": 391.41,
+        "max_ms": 471.77
+      },
+      "GET /movie/PH01": {
+        "statuses": [
+          200
+        ],
+        "runs_ms": [
+          298.66,
+          324.96,
+          314.97,
+          301.83,
+          340.04,
+          330.1,
+          291.54,
+          355.5,
+          412.23,
+          365.44
+        ],
+        "min_ms": 291.54,
+        "avg_ms": 333.53,
+        "max_ms": 412.23
+      },
+      "GET /booking/SC-101/seats": {
+        "statuses": [
+          200
+        ],
+        "runs_ms": [
+          470.66,
+          389.77,
+          316.85,
+          399.41,
+          380.02,
+          391.33,
+          494.04,
+          409.75,
+          460.92,
+          363.64
+        ],
+        "min_ms": 316.85,
+        "avg_ms": 407.64,
+        "max_ms": 494.04
+      },
+      "GET /movie/PH01?partial=1": {
+        "statuses": [
+          200
+        ],
+        "runs_ms": [
+          330.87,
+          400.49,
+          340.4,
+          392.29,
+          331.8,
+          400.42,
+          372.11,
+          359.6,
+          324.81,
+          442.64
+        ],
+        "min_ms": 324.81,
+        "avg_ms": 369.54,
+        "max_ms": 442.64
+      }
+    }
+  },
+  "BS-29-LIVE": {
+    "csrf_missing_token_http": 419,
+    "csrf_message": "Phiên làm việc đã hết hạn hoặc vừa thay đổi ở tab khác. Vui lòng thử lại.",
+    "env_files_tracked_in_git": [],
+    "real_secret_pattern_hits": [],
+    "pass": true
+  },
+  "BS-30-LIVE": {
+    "http": 200,
+    "has_aria_avail_A1": true,
+    "has_aria_held_D1_symbol": true,
+    "has_aria_maint_E3_symbol": true,
+    "has_aria_sold_D4_symbol": true,
+    "has_legend_symbols": true,
+    "pass": true
+  },
+  "BS-31": {
+    "concurrent_holds": [
+      {
+        "actor": "KH01",
+        "http": 422,
+        "body": "SQLSTATE[HY000]: General error: 5 database is locked (Connection: sqlite, Database: database/probe_nfr.sqlite, SQL: update \"ve\" set \"ma_don\" = ?, \"trang_thai\" = Trống, \"thoi_gian_giu_cho\" = ? where \"trang_thai\" = Đang giữ and \"thoi_gian_giu_cho\" is not null and \"thoi_gian_giu_cho\" <= 2026-12-21 12:10:51 and \"ma_suat\" = SC-101)",
+        "ms": 226.95
+      },
+      {
+        "actor": "KH02",
+        "http": 200,
+        "body": null,
+        "ms": 254.05
+      }
+    ],
+    "winners_count": 1,
+    "conflicts_count": 1,
+    "payment_completion": [
+      200,
+      "http://127.0.0.1:18082/tickets?ticket=DH20261221121051-923"
+    ],
+    "db_ve_SC101_A1": [
+      "SC-101-A1",
+      "DH20261221121051-923",
+      "Đã bán"
+    ],
+    "db_don_hang_A1": [
+      [
+        "DH20261221121051-923",
+        "KH02",
+        "Đã thanh toán",
+        "A1"
+      ]
+    ],
+    "pass": true
+  }
+}

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Feature\SupplementalBsTest" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" tests="26" assertions="108" errors="0" failures="7" skipped="0" time="37.279872">
+    <testsuite name="Tests\Feature\SupplementalBsTest::test_bs_age_boundaries" tests="9" assertions="27" errors="0" failures="3" skipped="0" time="17.767390">
+      <testcase name="test_bs_age_boundaries with data set &quot;BS-03&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="73" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="4.070860">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\SupplementalBsTest::test_bs_age_boundaries with data set "BS-03"&#13;
+BS-03 (T13, DOB=2014-12-22) failed age enforcement (BUG-CGV-04)
+Failed asserting that true is identical to false.
+&#13;
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:132</failure>
+        <system-out>BS-03 | rating=T13 show=SC-302 dob=2014-12-22 | expected_allowed=false actual_allowed=true http=200
+</system-out>
+      </testcase>
+      <testcase name="test_bs_age_boundaries with data set &quot;BS-04&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="73" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="1.617227">
+        <system-out>BS-04 | rating=T13 show=SC-302 dob=2013-12-22 | expected_allowed=true actual_allowed=true http=200
+</system-out>
+      </testcase>
+      <testcase name="test_bs_age_boundaries with data set &quot;BS-05&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="73" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="1.198594">
+        <system-out>BS-05 | rating=T13 show=SC-302 dob=2012-12-22 | expected_allowed=true actual_allowed=true http=200
+</system-out>
+      </testcase>
+      <testcase name="test_bs_age_boundaries with data set &quot;BS-06&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="73" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="1.448168">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\SupplementalBsTest::test_bs_age_boundaries with data set "BS-06"&#13;
+BS-06 (T16, DOB=2011-12-22) failed age enforcement (BUG-CGV-04)
+Failed asserting that true is identical to false.
+&#13;
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:132</failure>
+        <system-out>BS-06 | rating=T16 show=SC-101 dob=2011-12-22 | expected_allowed=false actual_allowed=true http=200
+</system-out>
+      </testcase>
+      <testcase name="test_bs_age_boundaries with data set &quot;BS-07&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="73" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="3.755727">
+        <system-out>BS-07 | rating=T16 show=SC-101 dob=2010-12-22 | expected_allowed=true actual_allowed=true http=200
+</system-out>
+      </testcase>
+      <testcase name="test_bs_age_boundaries with data set &quot;BS-08&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="73" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="1.297022">
+        <system-out>BS-08 | rating=T16 show=SC-101 dob=2009-12-22 | expected_allowed=true actual_allowed=true http=200
+</system-out>
+      </testcase>
+      <testcase name="test_bs_age_boundaries with data set &quot;BS-09&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="73" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="1.396010">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\SupplementalBsTest::test_bs_age_boundaries with data set "BS-09"&#13;
+BS-09 (T18, DOB=2009-12-22) failed age enforcement (BUG-CGV-04)
+Failed asserting that true is identical to false.
+&#13;
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:132</failure>
+        <system-out>BS-09 | rating=T18 show=SC-999 dob=2009-12-22 | expected_allowed=false actual_allowed=true http=200
+</system-out>
+      </testcase>
+      <testcase name="test_bs_age_boundaries with data set &quot;BS-10&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="73" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="1.497680">
+        <system-out>BS-10 | rating=T18 show=SC-999 dob=2008-12-22 | expected_allowed=true actual_allowed=true http=200
+</system-out>
+      </testcase>
+      <testcase name="test_bs_age_boundaries with data set &quot;BS-11&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="73" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="1.486102">
+        <system-out>BS-11 | rating=T18 show=SC-999 dob=2007-12-22 | expected_allowed=true actual_allowed=true http=200
+</system-out>
+      </testcase>
+    </testsuite>
+    <testsuite name="Tests\Feature\SupplementalBsTest::test_bs_combo_boundaries" tests="6" assertions="26" errors="0" failures="2" skipped="0" time="8.371063">
+      <testcase name="test_bs_combo_boundaries with data set &quot;BS-12&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="149" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="1.327761">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\SupplementalBsTest::test_bs_combo_boundaries with data set "BS-12"&#13;
+BS-12 (qty=-1) out-of-range combo must be rejected
+Failed asserting that true is identical to false.
+&#13;
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:165</failure>
+        <system-out>BS-12 | qty=-1 | expected_allowed=false actual_allowed=true count=0 subtotal=0
+</system-out>
+      </testcase>
+      <testcase name="test_bs_combo_boundaries with data set &quot;BS-13&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="149" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="1.316322">
+        <system-out>BS-13 | qty=0 | expected_allowed=true actual_allowed=true count=0 subtotal=0
+</system-out>
+      </testcase>
+      <testcase name="test_bs_combo_boundaries with data set &quot;BS-14&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="149" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="1.355736">
+        <system-out>BS-14 | qty=1 | expected_allowed=true actual_allowed=true count=1 subtotal=89000
+</system-out>
+      </testcase>
+      <testcase name="test_bs_combo_boundaries with data set &quot;BS-15&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="149" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="1.314668">
+        <system-out>BS-15 | qty=9 | expected_allowed=true actual_allowed=true count=9 subtotal=801000
+</system-out>
+      </testcase>
+      <testcase name="test_bs_combo_boundaries with data set &quot;BS-16&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="149" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="1.342640">
+        <system-out>BS-16 | qty=10 | expected_allowed=true actual_allowed=true count=10 subtotal=890000
+</system-out>
+      </testcase>
+      <testcase name="test_bs_combo_boundaries with data set &quot;BS-17&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="149" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="3" time="1.713935">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\SupplementalBsTest::test_bs_combo_boundaries with data set "BS-17"&#13;
+BS-17 (qty=11) out-of-range combo must be rejected
+Failed asserting that true is identical to false.
+&#13;
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:165</failure>
+        <system-out>BS-17 | qty=11 | expected_allowed=false actual_allowed=true count=11 subtotal=979000
+</system-out>
+      </testcase>
+    </testsuite>
+    <testsuite name="Tests\Feature\SupplementalBsTest::test_bs_movie_duration_boundaries" tests="6" assertions="28" errors="0" failures="2" skipped="0" time="7.994217">
+      <testcase name="test_bs_movie_duration_boundaries with data set &quot;BS-18&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="186" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="4" time="1.164210">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\SupplementalBsTest::test_bs_movie_duration_boundaries with data set "BS-18"&#13;
+BS-18 (59m) should be rejected (BUG-CGV-08 saved 59m)
+Failed asserting that 59 is not identical to 59.
+&#13;
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:214</failure>
+        <system-out>BS-18 | input=59 | expected_allowed=false saved_minutes=59
+</system-out>
+      </testcase>
+      <testcase name="test_bs_movie_duration_boundaries with data set &quot;BS-19&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="186" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="1.262297">
+        <system-out>BS-19 | input=60 | expected_allowed=true saved_minutes=60
+</system-out>
+      </testcase>
+      <testcase name="test_bs_movie_duration_boundaries with data set &quot;BS-20&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="186" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="1.362754">
+        <system-out>BS-20 | input=61 | expected_allowed=true saved_minutes=61
+</system-out>
+      </testcase>
+      <testcase name="test_bs_movie_duration_boundaries with data set &quot;BS-21&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="186" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="1.336864">
+        <system-out>BS-21 | input=239 | expected_allowed=true saved_minutes=239
+</system-out>
+      </testcase>
+      <testcase name="test_bs_movie_duration_boundaries with data set &quot;BS-22&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="186" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="1.393901">
+        <system-out>BS-22 | input=240 | expected_allowed=true saved_minutes=240
+</system-out>
+      </testcase>
+      <testcase name="test_bs_movie_duration_boundaries with data set &quot;BS-23&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="186" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="4" time="1.474191">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\SupplementalBsTest::test_bs_movie_duration_boundaries with data set "BS-23"&#13;
+BS-23 (241m) should be rejected (BUG-CGV-08 saved 241m)
+Failed asserting that 241 is not identical to 241.
+&#13;
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:214</failure>
+        <system-out>BS-23 | input=241 | expected_allowed=false saved_minutes=241
+</system-out>
+      </testcase>
+    </testsuite>
+    <testcase name="test_bs24_pricing_one_vnd" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="219" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="0.632616">
+      <system-out>BS-24 | BG03 input=1 -&gt; saved=1
+</system-out>
+    </testcase>
+    <testsuite name="Tests\Feature\SupplementalBsTest::test_bs_refund_time_boundaries" tests="2" assertions="10" errors="0" failures="0" skipped="0" time="1.257254">
+      <testcase name="test_bs_refund_time_boundaries with data set &quot;BS-25&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="248" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="0.647173">
+        <system-out>BS-25 | clock=2026-12-22 13:00:00 (120m trước 15:00) | eligible=true status=Hoàn tiền refunded=75000
+</system-out>
+      </testcase>
+      <testcase name="test_bs_refund_time_boundaries with data set &quot;BS-26&quot;" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="248" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="5" time="0.610081">
+        <system-out>BS-26 | clock=2026-12-22 12:59:00 (121m trước 15:00) | eligible=true status=Hoàn tiền refunded=75000
+</system-out>
+      </testcase>
+    </testsuite>
+    <testcase name="test_bs29_nfr02_security_controls" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="302" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="8" time="0.610706">
+      <system-out>BS-29-APP | bcrypt=true idor_ticket=403 idor_resend=403 rbac_admin=403 rbac_ops=403 webhook_bad_hmac=400
+</system-out>
+    </testcase>
+    <testcase name="test_bs30_nfr03_seat_map_accessibility" file="cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php" line="331" class="Tests\Feature\SupplementalBsTest" classname="Tests.Feature.SupplementalBsTest" assertions="4" time="0.646626">
+      <system-out>BS-30 | avail=true held(◷)=true maint(⊘)=true sold(×)=true
+</system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

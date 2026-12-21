@@ -1,0 +1,81 @@
+PHPUnit 11.5.58 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.2.12
+Configuration: cgv_run_lab\cgv-web\phpunit.xml
+
+BS-03 | rating=T13 show=SC-302 dob=2014-12-22 | expected_allowed=false actual_allowed=true http=200
+FBS-04 | rating=T13 show=SC-302 dob=2013-12-22 | expected_allowed=true actual_allowed=true http=200
+.BS-05 | rating=T13 show=SC-302 dob=2012-12-22 | expected_allowed=true actual_allowed=true http=200
+.BS-06 | rating=T16 show=SC-101 dob=2011-12-22 | expected_allowed=false actual_allowed=true http=200
+FBS-07 | rating=T16 show=SC-101 dob=2010-12-22 | expected_allowed=true actual_allowed=true http=200
+.BS-08 | rating=T16 show=SC-101 dob=2009-12-22 | expected_allowed=true actual_allowed=true http=200
+.BS-09 | rating=T18 show=SC-999 dob=2009-12-22 | expected_allowed=false actual_allowed=true http=200
+FBS-10 | rating=T18 show=SC-999 dob=2008-12-22 | expected_allowed=true actual_allowed=true http=200
+.BS-11 | rating=T18 show=SC-999 dob=2007-12-22 | expected_allowed=true actual_allowed=true http=200
+.BS-12 | qty=-1 | expected_allowed=false actual_allowed=true count=0 subtotal=0
+FBS-13 | qty=0 | expected_allowed=true actual_allowed=true count=0 subtotal=0
+.BS-14 | qty=1 | expected_allowed=true actual_allowed=true count=1 subtotal=89000
+.BS-15 | qty=9 | expected_allowed=true actual_allowed=true count=9 subtotal=801000
+.BS-16 | qty=10 | expected_allowed=true actual_allowed=true count=10 subtotal=890000
+.BS-17 | qty=11 | expected_allowed=false actual_allowed=true count=11 subtotal=979000
+FBS-18 | input=59 | expected_allowed=false saved_minutes=59
+FBS-19 | input=60 | expected_allowed=true saved_minutes=60
+.BS-20 | input=61 | expected_allowed=true saved_minutes=61
+.BS-21 | input=239 | expected_allowed=true saved_minutes=239
+.BS-22 | input=240 | expected_allowed=true saved_minutes=240
+.BS-23 | input=241 | expected_allowed=false saved_minutes=241
+FBS-24 | BG03 input=1 -> saved=1
+.BS-25 | clock=2026-12-22 13:00:00 (120m trước 15:00) | eligible=true status=Hoàn tiền refunded=75000
+.BS-26 | clock=2026-12-22 12:59:00 (121m trước 15:00) | eligible=true status=Hoàn tiền refunded=75000
+.BS-29-APP | bcrypt=true idor_ticket=403 idor_resend=403 rbac_admin=403 rbac_ops=403 webhook_bad_hmac=400
+.BS-30 | avail=true held(◷)=true maint(⊘)=true sold(×)=true
+.                                        26 / 26 (100%)
+
+Time: 00:37.434, Memory: 52.00 MB
+
+There were 7 failures:
+
+1) Tests\Feature\SupplementalBsTest::test_bs_age_boundaries with data set "BS-03" ('BS-03', 'SC-302', 'T13', '2014-12-22', false)
+BS-03 (T13, DOB=2014-12-22) failed age enforcement (BUG-CGV-04)
+Failed asserting that true is identical to false.
+
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:132
+
+2) Tests\Feature\SupplementalBsTest::test_bs_age_boundaries with data set "BS-06" ('BS-06', 'SC-101', 'T16', '2011-12-22', false)
+BS-06 (T16, DOB=2011-12-22) failed age enforcement (BUG-CGV-04)
+Failed asserting that true is identical to false.
+
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:132
+
+3) Tests\Feature\SupplementalBsTest::test_bs_age_boundaries with data set "BS-09" ('BS-09', 'SC-999', 'T18', '2009-12-22', false)
+BS-09 (T18, DOB=2009-12-22) failed age enforcement (BUG-CGV-04)
+Failed asserting that true is identical to false.
+
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:132
+
+4) Tests\Feature\SupplementalBsTest::test_bs_combo_boundaries with data set "BS-12" ('BS-12', -1, false, null)
+BS-12 (qty=-1) out-of-range combo must be rejected
+Failed asserting that true is identical to false.
+
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:165
+
+5) Tests\Feature\SupplementalBsTest::test_bs_combo_boundaries with data set "BS-17" ('BS-17', 11, false, null)
+BS-17 (qty=11) out-of-range combo must be rejected
+Failed asserting that true is identical to false.
+
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:165
+
+6) Tests\Feature\SupplementalBsTest::test_bs_movie_duration_boundaries with data set "BS-18" ('BS-18', 59, false)
+BS-18 (59m) should be rejected (BUG-CGV-08 saved 59m)
+Failed asserting that 59 is not identical to 59.
+
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:214
+
+7) Tests\Feature\SupplementalBsTest::test_bs_movie_duration_boundaries with data set "BS-23" ('BS-23', 241, false)
+BS-23 (241m) should be rejected (BUG-CGV-08 saved 241m)
+Failed asserting that 241 is not identical to 241.
+
+cgv_run_lab\cgv-web\tests\Feature\SupplementalBsTest.php:214
+
+FAILURES!
+Tests: 26, Assertions: 108, Failures: 7.

@@ -1,0 +1,33 @@
+﻿phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	﻿2026-12-20T05:23:56.3174949Z ##[group]Run ./vendor/bin/phpunit --testsuite=Unit --coverage-html=coverage-html --coverage-clover=coverage.xml --coverage-text=coverage-summary.txt --log-junit=unit-junit.xml
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3176225Z ^[[36;1m./vendor/bin/phpunit --testsuite=Unit --coverage-html=coverage-html --coverage-clover=coverage.xml --coverage-text=coverage-summary.txt --log-junit=unit-junit.xml^[[0m
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3176865Z ^[[36;1mcat coverage-summary.txt^[[0m
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3198889Z shell: /usr/bin/bash -e {0}
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3199253Z env:
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3199596Z   COMPOSER_PROCESS_TIMEOUT: 0
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3199933Z   COMPOSER_NO_INTERACTION: 1
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3200268Z   COMPOSER_NO_AUDIT: 1
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3200540Z ##[endgroup]
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3928692Z PHPUnit 11.5.58 by Sebastian Bergmann and contributors.
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3929168Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3929395Z Runtime:       PHP 8.3.38 with PCOV 1.0.12
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3930012Z Configuration: /home/runner/work/SoftwareTesting/SoftwareTesting/cgv-web/phpunit.xml
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:23:56.3930559Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8760238Z ..............................F.........................          56 / 56 (100%)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8760781Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8761068Z Time: 00:32.482, Memory: 62.50 MB
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8761600Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8762023Z There was 1 failure:
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8762294Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8762943Z 1) Tests\Unit\BookingServiceWhiteBoxTest::test_build_seat_inventory_matches_showtime_weekday_morning_pricing
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8766263Z BUG-05: Giá ghế trên sơ đồ phải khớp bảng giá Ngày thường Trước 17:00 (75.000 đ)
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8767022Z Failed asserting that 95000 is identical to 75000.
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8767320Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8767894Z /home/runner/work/SoftwareTesting/SoftwareTesting/cgv-web/tests/Unit/BookingServiceWhiteBoxTest.php:283
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8785869Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8796600Z FAILURES!
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8797182Z Tests: 56, Assertions: 120, Failures: 1.
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:28.8797647Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:29.1656055Z Generating code coverage report in Clover XML format ... done [00:00.289]
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:29.1656832Z 
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:29.3620086Z Generating code coverage report in HTML format ... done [00:00.196]
+phpunit-tests	Run Unit Tests with PCOV Code Coverage (White-Box + EP/BVA + Decision Table)	2026-12-20T05:24:29.3770590Z ##[error]Process completed with exit code 1.
