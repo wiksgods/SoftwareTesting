@@ -1,0 +1,17 @@
+﻿=== THÔNG TIN NỘP VIDEO DEMO & KHO GITHUB (NHÓM 05 – HUGGINGFACE) ===
+
+0. Lớp học phần / Nhóm / Đề tài:
+   2611COMP130702 (Ca 4) | Nhóm 05 – HuggingFace | Kiểm thử Hệ thống Quản lý và Đặt vé xem phim CGV
+
+1. Kho GitHub nhóm:
+   https://github.com/wiksgods/SoftwareTesting
+
+2. Link Video Demo (8–12 phút – YouTube Không công khai / Google Drive):
+  https://youtu.be/A624P10HgrA
+
+--- PHÂN CÔNG QUAY VIDEO LIỀN MẠCH (10 PHÚT 30 GIÂY – 5 NGƯỜI × 4 SLIDE LIÊN TIẾP) ---
+- Phút 00:00 – 02:00 | Nguyễn Cao Sang (Slides 1–4): Mở đầu, Tổng quan 6 phân hệ, Kế hoạch 12 mục, Ma trận rủi ro 5×5 & Ước lượng 3 điểm.
+- Phút 02:00 – 04:00 | Nguyễn Lê Hương Trang (Slides 5–8): Đặc tả 25 YC & Kiểm thử tĩnh, 4 cụm EP/BVA, 2 phiên Thăm dò & Phụ lục AI (3 ví dụ AI sai).
+- Phút 04:00 – 06:00 | Lê Thụy Ngọc Diễm (Slides 9–12): Chuyển trạng thái, RTM 25/25 yêu cầu chức năng, Mở file Excel 110 ca, Biểu đồ kết quả, 11 lỗi & 5 Whys.
+- Phút 06:00 – 08:15 | Hồ Văn Tài (Slides 13–16): Hộp trắng 3 hàm (PCOV đo dòng, bộ đếm riêng đo quyết định) & DEMO TRỰC TIẾP chạy `php artisan test --testsuite=Unit` (đối chiếu kết quả thực tế).
+- Phút 08:15 – 10:30 | Phùng Văn Toàn (Slides 17–20): Bảng quyết định, DEMO TRỰC TIẾP `npx playwright test` (đọc kết quả thực tế), CI Đỏ→Xanh, Mở Issue #22, tái hiện lỗi SĐT abc123 trên bản thử & Kết luận.
