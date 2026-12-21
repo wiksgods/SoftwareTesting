@@ -72,7 +72,7 @@ test.describe('CGV Cinemas API & HTTP Endpoint Tests', () => {
   });
 
   test('API-06 [CN5]: Webhook /payos/webhook và /payment/gateway/webhook từ chối chữ ký không hợp lệ', async ({ request }) => {
-    const res = await request.post('/payment/gateway/webhook', {
+    const gatewayRes = await request.post('/payment/gateway/webhook', {
       data: {
         order_id: 'DH-FAKE-001',
         status: 'PAID',
@@ -81,6 +81,28 @@ test.describe('CGV Cinemas API & HTTP Endpoint Tests', () => {
       },
       headers: { Accept: 'application/json' },
     });
-    expect([400, 403, 404, 422]).toContain(res.status());
+    expect(gatewayRes.status(), '/payment/gateway/webhook phải trả 400 khi sai chữ ký').toBe(400);
+    const gatewayJson = await gatewayRes.json();
+    expect(gatewayJson.ok).toBe(false);
+    expect(gatewayJson.message).toContain('Chữ ký');
+
+    const payosRes = await request.post('/payos/webhook', {
+      data: {
+        code: '00',
+        desc: 'success',
+        success: true,
+        data: {
+          orderCode: 99999901,
+          amount: 135000,
+          description: 'CGV FAKE WEBHOOK',
+        },
+        signature: 'invalid-payos-signature',
+      },
+      headers: { Accept: 'application/json' },
+    });
+    expect(payosRes.status(), '/payos/webhook phải trả 400 khi sai chữ ký').toBe(400);
+    const payosJson = await payosRes.json();
+    expect(payosJson.success).toBe(false);
+    expect(payosJson.message).toBe('Invalid signature');
   });
 });

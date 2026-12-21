@@ -33,7 +33,8 @@ SoftwareTesting/
 │   ├── ui/                                    # 10 kịch bản kiểm thử UI E2E Playwright (Page Object Model)
 │   └── api/                                   # 6 kịch bản kiểm thử API Playwright + Postman Collection
 ├── docs/                                      # Hồ sơ kiểm thử, bảng phân công, báo cáo hoàn tất
-├── evidence/                                  # Ảnh chụp màn hình minh chứng lỗi & giao diện thực tế
+├── evidence/                                  # Minh chứng đồ án CGV (bugs/, cgv-ui/, ci-logs/, ci-screenshots/, diagrams/, kiem_tra/)
+│   └── lab-swaglabs/                          # Lưu trữ riêng ảnh minh chứng bài thực hành Lab Swag Labs trước đồ án (Issues #1–#10)
 └── .github/
     ├── workflows/ci.yml                       # GitHub Actions: chạy PHPUnit + đo PCOV coverage + upload artifact
     ├── workflows/ui-api-tests.yml             # GitHub Actions: chạy 16 kịch bản Playwright UI & API

@@ -72,7 +72,32 @@
           "listen": "test",
           "script": {
             "exec": [
-              "pm.test('Rejects invalid signature', function () { pm.expect([400, 403, 404, 422]).to.include(pm.response.code); });"
+              "pm.test('Rejects invalid gateway signature with HTTP 400', function () { pm.response.to.have.status(400); });",
+              "pm.test('Response ok is false', function () { pm.expect(pm.response.json().ok).to.eql(false); });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TC-API-05: POST /payos/webhook rejects tampered signature",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"code\":\"00\",\"success\":true,\"data\":{\"orderCode\":99999901,\"amount\":135000},\"signature\":\"invalid\"}"
+        },
+        "url": "{{baseUrl}}/payos/webhook"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Rejects invalid payOS signature with HTTP 400', function () { pm.response.to.have.status(400); });",
+              "pm.test('Response success is false', function () { pm.expect(pm.response.json().success).to.eql(false); });"
             ],
             "type": "text/javascript"
           }
