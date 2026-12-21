@@ -78,7 +78,7 @@ class BookingServiceWhiteBoxTest extends TestCase
     }
 
     /**
-     * @return array<string, array{0: string[], 1: string, 2: bool, 3: string, 4: int, 5: bool, 6: string}>
+     * @return array<string, array{0: string[], 1: string, 2: bool, 3: string, 4: int, 5: int, 6: bool, 7: string}>
      */
     public static function decisionTablePricingCsvProvider(): array
     {
@@ -96,6 +96,7 @@ class BookingServiceWhiteBoxTest extends TestCase
                     (string) $data[2],
                     strtolower($data[3]) === 'true',
                     (string) $data[4],
+                    (int) $data[5],
                     (int) $data[6],
                     strtolower($data[7]) === 'true',
                     (string) $data[8],
@@ -113,6 +114,7 @@ class BookingServiceWhiteBoxTest extends TestCase
         string $voucherCode,
         bool $redeemPoints,
         string $customerTier,
+        int $customerPoints,
         int $expectedDiscount,
         bool $expectVoucherError,
         string $note
@@ -124,6 +126,11 @@ class BookingServiceWhiteBoxTest extends TestCase
             default => 'KH03',
         };
         $customer = KhachHang::with('theHoiVien')->findOrFail($khCode);
+        if ($customer->theHoiVien && (int) $customer->theHoiVien->diem_tich_luy !== $customerPoints) {
+            $customer->theHoiVien->update(['diem_tich_luy' => $customerPoints]);
+            $customer->refresh()->load('theHoiVien');
+        }
+        $this->assertSame($customerPoints, (int) $customer->theHoiVien?->diem_tich_luy, $note);
 
         $summary = $this->bookingService->calculateSummary(
             $showtime,
@@ -235,6 +242,24 @@ class BookingServiceWhiteBoxTest extends TestCase
 
         $res2 = $this->bookingService->calculateSummary($showtime, ['D1', 'D2'], [], 'TEST-ZERO', false, $kh);
         $this->assertStringContainsString('hết lượt sử dụng', (string) $res2['voucherError']);
+    }
+
+    /**
+     * MC/DC cặp độc lập cho điều kiện A ($redeemPoints): giữ cố định B ($card != null) và C (diem_tich_luy = 1450 >= 500),
+     * chỉ thay đổi duy nhất lựa chọn đổi điểm (false -> 0 đ, true -> 50.000 đ).
+     */
+    public function test_calculate_summary_mcdc_redeem_points_flag_only(): void
+    {
+        $showtime = SuatChieu::with(['phongChieu.ghes', 'phongChieu.rapChieu'])->findOrFail('SC-101');
+        $customer = KhachHang::with('theHoiVien')->findOrFail('KH01');
+        $this->assertGreaterThanOrEqual(500, (int) $customer->theHoiVien?->diem_tich_luy);
+
+        $withoutRedeem = $this->bookingService->calculateSummary($showtime, ['D1', 'D2'], [], '', false, $customer);
+        $withRedeem = $this->bookingService->calculateSummary($showtime, ['D1', 'D2'], [], '', true, $customer);
+
+        $this->assertSame(0, $withoutRedeem['discount']);
+        $this->assertSame(50000, $withRedeem['discount']);
+        $this->assertSame($withoutRedeem['ticketSubtotal'] - 50000, $withRedeem['totalPayable']);
     }
 
     /** MC/DC cho điều kiện đổi điểm (redeemPoints=true, customer=null -> $card=null) và cắt trần discount */

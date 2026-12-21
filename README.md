@@ -26,7 +26,7 @@ SoftwareTesting/
 ├── cgv-web/                                   # Mã nguồn ứng dụng PHP Laravel 12 (PL/BLL/DAL/DTO)
 │   ├── app/Services/                          # 3 hàm hộp trắng: validateSchedule, calculateSummary, verifyEmailChangeOtp
 │   └── tests/
-│       ├── Unit/                              # 56 ca Unit Test PHPUnit (Hộp trắng, EP/BVA, Decision Table, Refund)
+│       ├── Unit/                              # 56 ca Unit Test gốc (+1 ca MC/DC đổi điểm bổ sung = 57 ca Unit CI)
 │       └── Feature/                           # 72 ca Feature/Integration Test PHPUnit
 ├── tests/
 │   ├── data/                                  # Tập dữ liệu kiểm thử CSV tách khỏi mã nguồn (EP/BVA, Decision Table)
@@ -63,15 +63,29 @@ npm run build
 ### Bước 2: Chạy kiểm thử đơn vị & hồi quy (PHPUnit)
 ```bash
 cd SoftwareTesting/cgv-web
-# Chạy riêng bộ Unit Test (56 ca: Hộp trắng + EP/BVA CSV + Bảng quyết định + Hoàn vé)
+# Chạy riêng bộ Unit Test (56 ca gốc gồm 55 ca nghiệp vụ + 1 ExampleTest; +1 ca MC/DC bổ sung = 57 ca)
 php artisan test --testsuite=Unit
 
-# Chạy toàn bộ 128 ca PHPUnit (56 Unit + 72 Feature Regression)
+# Chạy toàn bộ bộ PHPUnit trên CI (Unit + 72 Feature Regression = 129 ca)
 php artisan test
 
-# Chạy kèm báo cáo độ bao phủ (cần PCOV hoặc Xdebug)
+# Chạy kèm báo cáo độ bao phủ dòng/phương thức (cần PCOV hoặc Xdebug)
 ./vendor/bin/phpunit --testsuite=Unit --coverage-html=coverage-html --coverage-text
 ```
+
+### Phân biệt số lượng ca kiểm thử & độ phủ dòng / nhánh quyết định
+- **Số lượng ca kiểm thử (không cộng dồn chéo):**
+  - **Unit Test PHPUnit (CI):** `56` ca gốc tại mốc đối chiếu `2699425` (`55` ca nghiệp vụ dùng SQLite `:memory:` + `1` `ExampleTest`); sau khi bổ sung ca MC/DC chỉ đổi cờ `redeemPoints` tại `BookingServiceWhiteBoxTest` nâng lên **`57` ca Unit**.
+  - **Feature / Integration Test PHPUnit (CI):** **`72` ca** hồi quy luồng nghiệp vụ đầu–cuối.
+  - **Ca cô lập bổ sung ngoài CI (`IsolatedRulesTest.php` trong gói minh chứng `5_MinhChung/kiem_tra/`):** **`25` ca** không phụ thuộc CSDL (`14` ca xét hạng thành viên theo điểm + `11` ca chuẩn hóa nhãn độ tuổi) — tách riêng, **không cộng vào tổng số ca CI**.
+  - **Playwright UI/API (CI):** **`16` kịch bản** (`10` UI Page Object + `6` API).
+- **Phân biệt độ phủ dòng (PCOV) và độ phủ nhánh/quyết định khảo sát:**
+  - **Độ phủ dòng (Line Coverage – PCOV, chạy bộ Unit gốc 56 ca):** toàn ứng dụng `12,27%` (`1.059/8.629` dòng); riêng `BookingService` đạt `69,88%` (`464/664`), `CinemaAdminService` `14,12%` (`72/510`), `AuthService` `8,39%` (`48/572`). PCOV chỉ đo **độ phủ dòng và phương thức**, không đo độ phủ nhánh bytecode.
+  - **Độ phủ hướng quyết định khảo sát (`if` / `elseif` / `foreach` / `catch` của 3 hàm hộp trắng, đo độc lập với PCOV):**
+    - `CinemaAdminService::validateSchedule()`: **10/10** hướng (**100,0%**).
+    - `BookingService::calculateSummary()` (CFG `fig05`: **17 nút, 25 cạnh, V(G) = 10**): **29/30** hướng (**96,7%** — còn 1 hướng chưa đi là nhánh `Sai` tại dòng 119 khi suất chiếu không có phòng chiếu).
+    - `AuthService::verifyEmailChangeOtp()`: **14/14** hướng (**100,0%**).
+    - Phép đo này chỉ thống kê các quyết định liệt kê trong 3 hàm, không đại diện cho toàn bộ nhánh toán tử ba ngôi (`?:`), `??`, `?->` hay nhánh bytecode.
 
 ### Bước 3: Chạy kiểm thử tự động giao diện & API (16 kịch bản Playwright)
 ```bash

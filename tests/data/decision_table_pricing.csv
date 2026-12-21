@@ -1,5 +1,5 @@
 case_id,seats_csv,voucher_code,redeem_points,customer_tier,customer_points,expected_discount,expect_voucher_error,note
-DT-01,"A1|A2","",false,Member,100,0,false,"Khong voucher, khong doi diem"
+DT-01,"A1|A2","",false,Member,240,0,false,"Khong voucher, khong doi diem"
 DT-02,"D1|D2","CGV-GOLD-50K",false,Gold,1450,50000,false,"Voucher fixed 50K hop le cho Gold, don >= 200K"
 DT-03,"D1|D2","CGV-VIP-80K",false,VIP,3820,80000,false,"Voucher fixed 80K hop le cho VIP, don >= 200K"
 DT-04,"D1|D2","CGV-VIP-80K",false,Gold,1450,0,true,"Gold dung voucher VIP -> tu choi"
