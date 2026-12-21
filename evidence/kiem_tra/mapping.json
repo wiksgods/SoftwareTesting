@@ -1,0 +1,44 @@
+{
+  "validateSchedule": {
+    "sha256": "9de66cd752cf1d9fbca7464498aea35c9225b927164a1303189d8505c47a6eab",
+    "decisions": {
+      "validateSchedule@52a": "if (! $normalizedDate || ! preg_match('/^\\d{1,2}:\\d{2}$/', trim($gioBatDau))) {",
+      "validateSchedule@52b": "if (! $normalizedDate || ! preg_match('/^\\d{1,2}:\\d{2}$/', trim($gioBatDau))) {",
+      "validateSchedule@64": "} catch (\\Throwable) {",
+      "validateSchedule@77": "if (! str_contains($supported, $room->dinh_dang_phong)) {",
+      "validateSchedule@88": "if ($conflict) {"
+    }
+  },
+  "calculateSummary": {
+    "sha256": "c97d4fd40fe3119ce90de1a98af39797b9d69893201ce49a080d399451c3586e",
+    "decisions": {
+      "calculateSummary@119": "if ($showtime->phongChieu) {",
+      "calculateSummary@120": "foreach ($showtime->phongChieu->ghes as $ghe) {",
+      "calculateSummary@131": "foreach ($seatCodes as $code) {",
+      "calculateSummary@138": "if ($loaiGhe === 'VIP') {",
+      "calculateSummary@141": "if ($loaiGhe === 'Sweetbox') {",
+      "calculateSummary@161": "foreach ($comboQuantities as $comboId => $qty) {",
+      "calculateSummary@163": "if ($qty === 0 || ! isset($combos[$comboId])) {",
+      "calculateSummary@188": "if ($cleanVoucher !== '') {",
+      "calculateSummary@190": "if (! $v) {",
+      "calculateSummary@192": "} elseif ($v->trang_thai === 'Hết hạn' || ($v->han_su_dung && $v->han_su_dung->lt($todayVn))) {",
+      "calculateSummary@195": "} elseif ($v->trang_thai !== 'Còn hiệu lực') {",
+      "calculateSummary@197": "} elseif ($v->so_luot_con_lai <= 0) {",
+      "calculateSummary@201": "if (! $eligibility['ok']) {",
+      "calculateSummary@203": "} elseif ($ticketSubtotal < (int) $v->don_toi_thieu) {",
+      "calculateSummary@220": "if ($redeemPoints && $card && $card->diem_tich_luy >= $redeemCost) {"
+    }
+  },
+  "verifyEmailChangeOtp": {
+    "sha256": "03eddec7ffe84ee2b383970c5b669660a2e59af23d0849150df1ad5da0943d32",
+    "decisions": {
+      "verifyEmailChangeOtp@228": "if ($pendingEmail === '') {",
+      "verifyEmailChangeOtp@233": "if (strlen($otpInput) !== 6) {",
+      "verifyEmailChangeOtp@244": "if (! $activeOtp) {",
+      "verifyEmailChangeOtp@247": "if ($activeOtp->attempts >= $activeOtp->max_attempts) {",
+      "verifyEmailChangeOtp@250": "if (now()->greaterThan($activeOtp->expires_at)) {",
+      "verifyEmailChangeOtp@254": "if (! Hash::check($otpInput, $activeOtp->otp_hash)) {",
+      "verifyEmailChangeOtp@261": "if ($dup && $dup->ma_kh !== $kh->ma_kh) {"
+    }
+  }
+}

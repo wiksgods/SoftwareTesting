@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Feature\ReviewTest" file="E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php" tests="8" assertions="18" errors="0" failures="5" skipped="0" time="27.105965">
+    <testsuite name="Tests\Feature\ReviewTest::test_registration" tests="5" assertions="10" errors="0" failures="3" skipped="0" time="20.278190">
+      <testcase name="test_registration with data set &quot;BUG-01a&quot;" file="E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php" line="24" class="Tests\Feature\ReviewTest" classname="Tests.Feature.ReviewTest" assertions="2" time="12.152230">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ReviewTest::test_registration with data set "BUG-01a"&#13;
+Failed asserting that true is identical to false.
+&#13;
+E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php:30</failure>
+        <system-out>phone=abc123 length=10 created=yes status=Chờ xác thực
+</system-out>
+      </testcase>
+      <testcase name="test_registration with data set &quot;BUG-01b&quot;" file="E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php" line="24" class="Tests\Feature\ReviewTest" classname="Tests.Feature.ReviewTest" assertions="2" time="1.921395">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ReviewTest::test_registration with data set "BUG-01b"&#13;
+Failed asserting that true is identical to false.
+&#13;
+E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php:30</failure>
+        <system-out>phone=090912345 length=10 created=yes status=Chờ xác thực
+</system-out>
+      </testcase>
+      <testcase name="test_registration with data set &quot;BUG-02&quot;" file="E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php" line="24" class="Tests\Feature\ReviewTest" classname="Tests.Feature.ReviewTest" assertions="2" time="1.910514">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ReviewTest::test_registration with data set "BUG-02"&#13;
+Failed asserting that true is identical to false.
+&#13;
+E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php:30</failure>
+        <system-out>phone= length=33 created=yes status=Chờ xác thực
+</system-out>
+      </testcase>
+      <testcase name="test_registration with data set &quot;PW09&quot;" file="E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php" line="24" class="Tests\Feature\ReviewTest" classname="Tests.Feature.ReviewTest" assertions="2" time="1.969191">
+        <system-out>phone= length=9 created=yes status=Chờ xác thực
+</system-out>
+      </testcase>
+      <testcase name="test_registration with data set &quot;PW31&quot;" file="E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php" line="24" class="Tests\Feature\ReviewTest" classname="Tests.Feature.ReviewTest" assertions="2" time="2.324860">
+        <system-out>phone= length=31 created=yes status=Chờ xác thực
+</system-out>
+      </testcase>
+    </testsuite>
+    <testcase name="test_age_04" file="E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php" line="32" class="Tests\Feature\ReviewTest" classname="Tests.Feature.ReviewTest" assertions="1" time="2.261945">
+      <failure type="PHPUnit\Framework\AssertionFailedError">Tests\Feature\ReviewTest::test_age_04&#13;
+Hold accepted: ["A1"]
+&#13;
+E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php:44</failure>
+      <system-out>DOB=2011-05-01 movie=PH01 rating=T16 show=2026-12-22 00:00:00
+</system-out>
+    </testcase>
+    <testcase name="test_price_11" file="E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php" line="46" class="Tests\Feature\ReviewTest" classname="Tests.Feature.ReviewTest" assertions="5" time="2.811837">
+      <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ReviewTest::test_price_11&#13;
+Invalid prices must leave BG03 unchanged
+Failed asserting that two arrays are identical.
+--- Expected
++++ Actual
+@@ @@
+ Array &amp;0 [
+-    0 =&gt; 135000,
++    0 =&gt; 50000,
+     1 =&gt; 135000,
+ ]
+&#13;
+E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php:54</failure>
+      <system-out>BG03 input=-50000 stored=50000
+BG03 input=0 stored=135000
+</system-out>
+    </testcase>
+    <testcase name="test_points_pair" file="E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php" line="56" class="Tests\Feature\ReviewTest" classname="Tests.Feature.ReviewTest" assertions="2" time="1.753992">
+      <system-out>KH01 points=1450 redeem=0 discount=0
+KH01 points=1450 redeem=1 discount=50000
+</system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

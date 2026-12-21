@@ -1,0 +1,56 @@
+PHPUnit 11.5.58 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.5.1
+
+phone=abc123 length=10 created=yes status=Chờ xác thực
+Fphone=090912345 length=10 created=yes status=Chờ xác thực
+Fphone= length=33 created=yes status=Chờ xác thực
+Fphone= length=9 created=yes status=Chờ xác thực
+.phone= length=31 created=yes status=Chờ xác thực
+.DOB=2011-05-01 movie=PH01 rating=T16 show=2026-12-22 00:00:00
+FBG03 input=-50000 stored=50000
+BG03 input=0 stored=135000
+FKH01 points=1450 redeem=0 discount=0
+KH01 points=1450 redeem=1 discount=50000
+.                                                            8 / 8 (100%)
+
+Time: 00:27.168, Memory: 48.00 MB
+
+There were 5 failures:
+
+1) Tests\Feature\ReviewTest::test_registration with data set "BUG-01a" ('abc123', 10, false)
+Failed asserting that true is identical to false.
+
+E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php:30
+
+2) Tests\Feature\ReviewTest::test_registration with data set "BUG-01b" ('090912345', 10, false)
+Failed asserting that true is identical to false.
+
+E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php:30
+
+3) Tests\Feature\ReviewTest::test_registration with data set "BUG-02" ('', 33, false)
+Failed asserting that true is identical to false.
+
+E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php:30
+
+4) Tests\Feature\ReviewTest::test_age_04
+Hold accepted: ["A1"]
+
+E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php:44
+
+5) Tests\Feature\ReviewTest::test_price_11
+Invalid prices must leave BG03 unchanged
+Failed asserting that two arrays are identical.
+--- Expected
++++ Actual
+@@ @@
+ Array &0 [
+-    0 => 135000,
++    0 => 50000,
+     1 => 135000,
+ ]
+
+E:\workspace\CGV05fix1221\lab\cgv-web\tests\Feature\ReviewTest.php:54
+
+FAILURES!
+Tests: 8, Assertions: 18, Failures: 5.
